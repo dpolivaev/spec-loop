@@ -545,9 +545,23 @@ only when the User explicitly requests lower-level review.
 Test-only elements go in **Test specification**, not Design, unless
 task changes test infrastructure.
 
-When changing tools/APIs/serialized payloads, Design must show full
-target request/response structures and enums. Examples supplement,
-don't replace spec.
+Design must specify the complete target contract, including request and
+response structures and enums for changed tools, APIs, and serialized
+payloads. A contract specification the project keeps current as the
+contract changes is a [living project document](SKILL.md#living-project-documents).
+
+For unchanged details already defined exactly in an existing specification,
+link directly to the relevant section or entry. If a direct link is
+unavailable, link to the file and give the exact heading or other identifier
+for the relevant part. State which details the reference covers; a file link
+alone is enough only if the whole file defines those details.
+
+State all proposed contract changes and required behavior, exceptions, and
+failure rules not covered by the reference in Design. If no existing
+specification defines the details exactly, state them in Design. Do not
+assume a project has a separate specification or require a particular
+format. Examples supplement the contract; they do not replace it. These
+references do not replace required diagrams or their required content.
 
 When Scenario or Glossary exists, Design uses their canonical terms.
 Do not redefine Glossary terms in Design.
