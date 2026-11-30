@@ -102,12 +102,8 @@ A material decision point is any choice the assistant would need to
 make, imply, or write as final content, where a different answer could
 become an important open decision under this skill.
 
-Every material decision point must be classified as exactly one allowed
-screening outcome before dependent final content is written.
-
-Mandatory decision screening means classifying each material decision
-point, not asking about each one. Only the `pending User answer as a
-clarification question` outcome requires a clarification question.
+Classify each point as exactly one [allowed outcome](#decision-screening-outcomes).
+Only `pending User answer as a clarification question` requires a question.
 
 ## Decision tree
 
@@ -119,10 +115,8 @@ If no important open decision remains:
 - do not start clarification batching or durable-state recording for
   this skill.
 
-When this skill is used for mandatory decision screening, return at
-this step only after every material decision point for the screened
-content is classified as resolved from determining evidence or outside
-clarification.
+For mandatory decision screening, take this early exit only if the
+[screening outcomes allow dependent final content](#decision-screening-outcomes).
 
 ### 2. Answer simple cases inline
 
@@ -266,10 +260,11 @@ Outside-clarification choices are not determining evidence and are not
 User-confirmed decisions. Return them to the invoking workflow and
 record them only where that workflow owns them.
 
-Only resolved and outside-clarification outcomes allow dependent final
-content to be written immediately. Pending User-check or User-answer
-outcomes must be resolved before writing dependent final content.
-Blocked outcomes return control to the invoking workflow.
+Write dependent final content only once every material decision point
+for that content is classified as resolved from determining evidence or
+outside clarification. Resolve pending User checks or answers first.
+Blocked outcomes return control to the invoking workflow without
+writing dependent final content.
 
 ## Clarification effort question
 

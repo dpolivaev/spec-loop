@@ -22,7 +22,7 @@ unchanged reuse, **±** for modifications, and **-** for removals relative
 to the task's starting state. Removed elements remain visible for review,
 not as retained target structure.
 
-[Task-file Path Guidance](../skills/spec-loop-plan-task/task-file-path-guidance.md#planned-changes-in-design-class-diagrams)
+[Task-file diagram syntax guidance](../skills/spec-loop-plan-task/diagram-syntax-guidance.md#planned-changes-in-design-class-diagrams)
 defines the normative rules: scope, independent type/member
 classification, exact starting-state declarations for removals,
 modification versus replacement, target relationships, and

@@ -4,19 +4,15 @@ This file applies only on the Task-file path during
 implementation.
 
 Use it with the shared core in
-[implementation-flow-guidance.md](implementation-flow-guidance.md)
-and the task-file mechanics in
-[spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md).
-It defines only the task-file implementation-time delta.
-
-Task-file lifecycle, subtask, and folder ownership remain in the
-Task-file Path Guidance.
-
-When a task file has or may have subtasks, apply the subtask
-heading/status search rule from
-[spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md) before selecting
-the active subtask, claiming lifecycle status, or making lifecycle
-changes.
+[implementation-flow-guidance.md](implementation-flow-guidance.md).
+For task-file identification, lifecycle changes, and task-scoped
+commits, read the applicable sections of the planning companion:
+[Task-file path readiness](../spec-loop-plan-task/task-file-path-guidance.md#task-file-path-readiness),
+[Task Artifacts and Administration](../spec-loop-plan-task/task-file-path-guidance.md#task-artifacts-and-administration),
+and [Task States](../spec-loop-plan-task/task-file-path-guidance.md#task-states).
+When the task file has or may have subtasks, apply the heading/status
+search rule before selecting the active subtask, claiming lifecycle
+status, or making lifecycle changes.
 
 Do not treat the active subtask as self-sufficient. Before
 implementation or implementation-time clarification from a subtask,

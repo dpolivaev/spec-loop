@@ -41,24 +41,20 @@ the current subtask and the task-level context it needs must meet the
 full task-file requirements, even if the User allows planning and
 execution together.
 
-Before asking the User to approve EXECUTION, the LLM must self-check
-that the current task meets all applicable requirements of this file
-and any path-specific companion rules. If the task uses subtasks,
-apply that self-check to the current subtask plus needed task-level
-context. In either case, the result must be correct, internally
-consistent, and compliant with `AGENTS.md` and applicable glossary
-rules.
+When checking readiness before evaluation or approval, read and apply
+[readiness-guidance.md](readiness-guidance.md). Do not load the checklist
+when starting to draft the task.
 
 For investigation-only work, use the chosen form's format. Scope states
-what will be investigated and what output is expected. Record what the
+what will be investigated and the expected output. Record what the
 investigation blocks or makes possible, its starting evidence and known
-facts, and the limit against shipping product, test, build, config, or
-runtime changes, or the documentation updates that go with those changes.
-Use their separate sections in a task file, or Scope in a chat-only task.
-Design states the approach. Test specification
-is `N/A` unless specific review checks are needed. Record the final
-reviewed output in Findings for a task file or Scope for a chat-only
-task, keeping it distinct from the starting evidence.
+facts, and the constraint against shipping product, test, build, config,
+or runtime changes or their coupled documentation. Use their separate
+sections in a task file, or Scope in a chat-only task. Design states the
+approach. Test specification is `N/A` unless specific review checks are
+needed. Findings is absent before execution. After execution, record the
+reviewed output in Findings for a task file or Scope for a chat-only task,
+keeping it distinct from the starting evidence.
 
 At any point while drafting or revising the active task artifact, if
 any content would depend on an unresolved material branch about scope,
@@ -101,10 +97,10 @@ this file and the applicable planning and clarification rules.
    update the affected content and return to the remaining work. Use
    the clarification skill for important open decisions as required.
 5. **Perform the required readiness checks.**
-   Check the plan against confirmed requirements and applicable guidance.
-   Use mechanical checks for mechanical rules where practical. Render
-   and inspect diagrams as required. Identify actual failures rather
-   than starting another unrestricted planning pass.
+   Apply [readiness-guidance.md](readiness-guidance.md) to the plan. Use
+   mechanical checks for mechanical rules where practical. Render and
+   inspect diagrams as required. Identify actual failures rather than
+   starting another unrestricted planning pass.
 6. **Repair actual failures.**
    Make the smallest complete correction and recheck affected content
    and dependencies. Repeat broader checks when the change affects

@@ -18,20 +18,8 @@ Shared trust, naming, and writing-style rules stay in
 Security evaluation rules stay in
 [security-evaluation-guidance.md](./security-evaluation-guidance.md).
 
-Before drafting this kind of review:
-
-- read [spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md) for shared planning,
-  glossary, and phase terminology that this review may reuse;
-- read [spec-loop-plan-task/common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md) for shared
-  section formatting, glossary expectations, and testing-policy shape
-  reused by this review; and
-- read [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md) only if
-  this review needs diagrams or another task-file convention reused
-  from there.
-
-Reuse only the conventions this review actually needs.
-Other Spec Loop workflow rules do not matter when creating the review
-document itself.
+Use the assessment reads in [SKILL.md](SKILL.md). Reuse only the
+conventions this review needs, not the planning workflow.
 
 ## Purpose
 

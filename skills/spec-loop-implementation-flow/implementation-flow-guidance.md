@@ -28,8 +28,6 @@ expressing those shared rules.
   decide how to express it.
 
 Implementation-start checklist:
-- stay inside the approved current increment;
-- return new implementation work outside that increment to PLAN;
 - do not make implementation edits outside the approved design
   boundary unless this guidance or the User explicitly authorizes
   them;
@@ -196,7 +194,12 @@ Complete planned changes to the document list if the project uses one.
 If a required action is absent from Design, or an action would change
 approved task meaning, use route C before continuing.
 
-Record the authorized change as the path companion requires.
+Record the authorized change as the path companion requires. When it
+affects task-file diagrams, apply the
+[diagram requirements](../spec-loop-plan-task/task-file-path-guidance.md#diagrams)
+and read [diagram syntax guidance](../spec-loop-plan-task/diagram-syntax-guidance.md)
+before revising or checking diagram syntax or planned-change markers.
+Reading approved diagrams to implement them does not trigger that read.
 
 Keep accepted clarifications and approved deviations in canonical task
 sections rather than logging that conversation history in
@@ -331,22 +334,3 @@ Before reaching `review`, ensure that:
 
 If any check fails, do not reach `review`. Complete the missing work or
 follow the appropriate route from Section 2.
-
-## 6. Handoff triggers
-
-Use these handoffs only when the trigger occurs. Otherwise stay in this
-implementation flow for the approved current increment.
-
-- If there is no approved active task, stop and use
-  [spec-loop-plan-task](../spec-loop-plan-task/SKILL.md).
-- If implementation uncovers a change that needs renewed planning or
-  execution approval under route C, return to
-  [spec-loop-plan-task](../spec-loop-plan-task/SKILL.md). For task-file
-  work, execution can resume only after
-  [approval preparation](../spec-loop-prepare-execution-approval/SKILL.md)
-  prepares renewed approval and the User approves it.
-- If additional implementation work appears outside the approved
-  current increment before route E, do not continue in execution by
-  inertia. Return it to
-  [spec-loop-plan-task](../spec-loop-plan-task/SKILL.md) for
-  planning-form selection.

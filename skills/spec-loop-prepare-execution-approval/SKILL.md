@@ -7,43 +7,47 @@ description: >-
   feedback, review, or execution approval.
 ---
 
-This skill is mandatory only on the task-file path of the
-`spec-loop-plan-task` workflow. It is not used for chat-only planning
-path work kept in chat.
+If no task file is active, the current increment is unclear, or the task
+is chat-only, continue under [spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md)
+instead.
 
-Before work: read [spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md), follow all files it
-requires, and apply the full `spec-loop-plan-task` bundle as shared
-convention guidance. Then read
-[execution-approval-guidance.md](execution-approval-guidance.md).
+## Required guidance
 
-Update the same active task file for user-facing review readiness. Do
-not create a second task artifact or a new pre-execution task status.
+Read [execution-approval-guidance.md](execution-approval-guidance.md),
+[common task guidance](../spec-loop-plan-task/common-task-guidance.md), and
+[task-file path guidance](../spec-loop-plan-task/task-file-path-guidance.md).
+Use the [shared readiness checklist](../spec-loop-plan-task/readiness-guidance.md)
+at the readiness check. Read the following only as applicable:
 
-Use [execution-approval-guidance.md](execution-approval-guidance.md) as the authoritative source
-for readiness checks, diagram-first preparation, duplication removal,
-user-facing review gating, and approval-seeking output.
+- [Scenario and Glossary guidance](../spec-loop-plan-task/scenario-and-glossary-guidance.md)
+  when checking Scenario or Glossary, and the
+  [glossary diagram rules](../spec-loop-write-glossary/glossary-format.md#diagram-rules)
+  when checking a task visual glossary.
+- [Diagram syntax guidance](../spec-loop-plan-task/diagram-syntax-guidance.md)
+  when writing, revising, or checking diagram syntax or planned-change markers.
+- [spec-loop-write-readable-tests/SKILL.md](../spec-loop-write-readable-tests/SKILL.md)
+  and its [Spec Loop verification guidance](../spec-loop-write-readable-tests/spec-loop-task-verification.md)
+  when checking or revising the Test specification.
+- [spec-loop-plan-work-breakdown/SKILL.md](../spec-loop-plan-work-breakdown/SKILL.md)
+  when checking a file-based work breakdown.
 
-Follow [execution-approval-guidance.md](execution-approval-guidance.md) for the allowed user-facing
-outcomes and response rules.
+If the work returns to planning-form selection or drafting beyond
+readiness repairs, follow [spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md).
+Use [planning-form selection guidance](../spec-loop-plan-task/planning-form-selection-guidance.md)
+if the finding reopens the planning form; do not rerun selection simply
+because the task has reached approval preparation.
 
-If readiness checks find directly fixable task defects, update the
-active task in place and re-run the readiness checks before producing
-user-facing output, except for structural decomposition changes
-handled specially by [execution-approval-guidance.md](execution-approval-guidance.md).
+## Readiness loop
 
-If readiness checks find issues that can be resolved from existing
-evidence, update the active task in place and re-run the readiness
-checks before producing user-facing output.
+Follow the [readiness loop](execution-approval-guidance.md#3-readiness-loop)
+for repairs and the [allowed outcomes](execution-approval-guidance.md#2-allowed-user-facing-outcomes)
+for the review gate. Its branches use
+[spec-loop-compact-task-file/SKILL.md](../spec-loop-compact-task-file/SKILL.md)
+when compaction is needed and
+[spec-loop-clarify-task/SKILL.md](../spec-loop-clarify-task/SKILL.md)
+when an important open decision remains.
 
-If readiness checks show that task-file compaction is needed, use
-[spec-loop-compact-task-file/SKILL.md](../spec-loop-compact-task-file/SKILL.md) and then resume this skill.
-
-If any important open decision remains and it is
-user-preference-sensitive, needed to choose the next path, or could
-materially change scope, constraints, design, or test specification,
-do not end with a blocker list. Invoke
-[spec-loop-clarify-task/SKILL.md](../spec-loop-clarify-task/SKILL.md) in the same turn, then resume this
-skill after clarification before seeking execution approval.
+## After approval
 
 After task-file execution approval:
 - implementation work is governed by
@@ -52,7 +56,3 @@ After task-file execution approval:
   path: perform only the approved investigation, record final output in
   `Findings`, satisfy any `Test specification`, and move the task or
   subtask to `review`.
-
-If no active task file exists, if the current increment is unclear, or
-if chat-only planning is in use, do not use this skill. Continue task
-work under the `spec-loop-plan-task` bundle instead.

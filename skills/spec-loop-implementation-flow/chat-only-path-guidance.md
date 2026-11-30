@@ -37,8 +37,8 @@ blocks is the current task state.
 Only these chat-only revisions are allowed:
 
 - emit `Task changes:` with changed sections only, following
-  [spec-loop-plan-task/chat-only-path-guidance.md](../spec-loop-plan-task/chat-only-path-guidance.md), when the
-  shared core allows that change;
+  [Chat-only task revisions](../spec-loop-plan-task/chat-only-path-guidance.md#chat-only-task-revisions)
+  when the shared core allows that change;
 - repeat the complete current task with its title, identifier, and three
   sections when the User asks, when its current state is not clear enough
   to continue safely, or before moving it to a task file; and

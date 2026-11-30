@@ -58,7 +58,10 @@ When Scenario or task Glossary work is needed, it also uses
 plus **[chat-only-path-guidance.md](../skills/spec-loop-plan-task/chat-only-path-guidance.md)**
 on the chat-only path and
 **[task-file-path-guidance.md](../skills/spec-loop-plan-task/task-file-path-guidance.md)**
-on the task-file path.
+on the task-file path. The separate
+[diagram syntax guidance](../skills/spec-loop-plan-task/diagram-syntax-guidance.md)
+is required for writing, revising, or checking diagram syntax or
+planned-change markers, not for lifecycle-only updates.
 
 The [spec-loop-write-glossary](../skills/spec-loop-write-glossary/) skill defines the Spec Loop AsciiDoc project glossary
 format in
@@ -79,7 +82,9 @@ assessment, a file-wise walk-through, or both.
 The model uses these skills while drafting and updating plans, task,
 or review artifacts; you review and approve either a fileless chat
 task or a task-file plan before execution. Approved implementation
-then continues under [spec-loop-implementation-flow](../skills/spec-loop-implementation-flow/).
+then continues under [spec-loop-implementation-flow](../skills/spec-loop-implementation-flow/),
+which uses the approved task and the guidance for the applicable
+implementation actions rather than loading the full planning bundle.
 On task-file implementation work, it governs implementation-time
 routing, `Implementation notes`, and the move to `review`. On the
 chat-only path, it keeps the current task up to date, repeats it when

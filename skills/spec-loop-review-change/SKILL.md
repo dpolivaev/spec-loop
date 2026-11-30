@@ -40,9 +40,19 @@ Do not load `github-gitlab-evidence-guidance.md` for branch diffs,
 commit ranges, current local changes, or other local Git review
 targets.
 
-Do not load `spec-loop-plan-task` by default. Only the assessment mode
-reuses parts of it, and only for the specific conventions it actually
-needs.
+Do not load the planning bundle. Before drafting an assessment, read
+[the planning skill](../spec-loop-plan-task/SKILL.md) and
+[common task guidance](../spec-loop-plan-task/common-task-guidance.md)
+for the shared terminology and document conventions the assessment reuses.
+Read [task-file path guidance](../spec-loop-plan-task/task-file-path-guidance.md)
+only if the assessment uses diagrams or another task-file convention.
+Read [diagram syntax guidance](../spec-loop-plan-task/diagram-syntax-guidance.md)
+only when writing, revising, or checking that syntax or planned-change markers.
+
+Use [spec-loop-write-readable-tests/SKILL.md](../spec-loop-write-readable-tests/SKILL.md)
+when reviewing added or changed tests or reconstructing a Test specification.
+Use its [Spec Loop verification guidance](../spec-loop-write-readable-tests/spec-loop-task-verification.md)
+when reconstructing a Test specification.
 
 Use [spec-loop-clarify-task](../spec-loop-clarify-task/SKILL.md) when
 an unresolved choice could materially change trust, evidence source,

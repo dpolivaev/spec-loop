@@ -35,7 +35,9 @@ This repository currently ships these skills:
      [skills/spec-loop-plan-task/chat-only-path-guidance.md](../skills/spec-loop-plan-task/chat-only-path-guidance.md)
      on the chat-only path, and
      [skills/spec-loop-plan-task/task-file-path-guidance.md](../skills/spec-loop-plan-task/task-file-path-guidance.md)
-     on the task-file path.
+     on the task-file path, plus
+     [diagram syntax guidance](../skills/spec-loop-plan-task/diagram-syntax-guidance.md)
+     when writing, revising, or checking diagram syntax or planned-change markers.
 
 2. **[spec-loop-plan-work-breakdown](../skills/spec-loop-plan-work-breakdown/)**
    - the file-based work breakdown skill used after planning-form
@@ -172,7 +174,9 @@ This repository currently ships these skills:
      to a task file when chat-only no longer fits.
    * **[skills/spec-loop-plan-task/task-file-path-guidance.md](../skills/spec-loop-plan-task/task-file-path-guidance.md)**
      defines the task-file-specific rules: task files, lifecycle and
-     traceability requirements, subtasks, and diagram rules.
+     traceability requirements, subtasks, and diagram requirements.
+   * **[diagram-syntax-guidance.md](../skills/spec-loop-plan-task/diagram-syntax-guidance.md)**
+     defines task-file diagram syntax and planned-change markers.
    * **[skills/spec-loop-prepare-execution-approval/execution-approval-guidance.md](../skills/spec-loop-prepare-execution-approval/execution-approval-guidance.md)**
      defines task-file approval-readiness preparation before
      execution approval.
@@ -248,6 +252,8 @@ Recommended quick-check order:
 - [skills/spec-loop-plan-task/scenario-and-glossary-guidance.md](../skills/spec-loop-plan-task/scenario-and-glossary-guidance.md)
 - [skills/spec-loop-plan-task/chat-only-path-guidance.md](../skills/spec-loop-plan-task/chat-only-path-guidance.md)
 - [skills/spec-loop-plan-task/task-file-path-guidance.md](../skills/spec-loop-plan-task/task-file-path-guidance.md)
+- [skills/spec-loop-plan-task/diagram-syntax-guidance.md](../skills/spec-loop-plan-task/diagram-syntax-guidance.md)
+  when writing, revising, or checking diagram syntax or planned-change markers
 - [skills/spec-loop-prepare-execution-approval/execution-approval-guidance.md](../skills/spec-loop-prepare-execution-approval/execution-approval-guidance.md)
 - [skills/spec-loop-implementation-flow/implementation-flow-guidance.md](../skills/spec-loop-implementation-flow/implementation-flow-guidance.md)
 - [skills/spec-loop-implementation-flow/chat-only-path-guidance.md](../skills/spec-loop-implementation-flow/chat-only-path-guidance.md)

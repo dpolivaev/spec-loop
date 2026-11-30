@@ -7,10 +7,7 @@ description: >-
   review checkpoint.
 ---
 
-Use this skill after execution approval for implementation work in an
-approved chat-only or task-file task.
-
-If no approved active task exists, return to
+If no approved task governs a clear current increment, stop and return to
 [spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md).
 
 ## Core rules
@@ -27,9 +24,9 @@ If no approved active task exists, return to
   task-file path before continuing.
 - This skill governs only the approved current increment until it
   reaches `review`.
-- If the User introduces additional implementation work outside that
-  increment, return it to [spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md) for route
-  selection and any renewed execution approval.
+- Return additional implementation work outside that increment to
+  [spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md) for
+  planning-form selection and any required execution approval.
 - Before presenting work as ready, perform the `Implementation notes`
   check.
 - If another implementation-related skill conflicts with this skill or
@@ -38,7 +35,6 @@ If no approved active task exists, return to
 
 ## Read and path selection
 
-- Read [spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md) and the files it requires.
 - Choose the active path:
   - task-file path = an approved task file controls the current
     increment
@@ -50,16 +46,39 @@ If no approved active task exists, return to
     - [chat-only-path-guidance.md](chat-only-path-guidance.md)
     - [task-file-path-guidance.md](task-file-path-guidance.md)
 
-Keep using the approved active task as the source of truth. Edit the
-active task file or canonical chat-only task only when the shared
-core and the active path companion allow it.
+Read the approved Scope, Constraints, Design, Test specification, and
+any other sections or diagrams needed to implement the current increment.
+Do not load the planning bundle at implementation start. Read or use
+these references only when the action applies:
 
-[implementation-flow-guidance.md](implementation-flow-guidance.md) defines the route rules, when
-canonical task sections may change, the meaning of `review`,
-`Implementation notes`, and the completion checklist.
+- On the task-file path, use the planning companion's
+  [task identification](../spec-loop-plan-task/task-file-path-guidance.md#task-file-path-readiness),
+  [administration](../spec-loop-plan-task/task-file-path-guidance.md#task-artifacts-and-administration),
+  and [lifecycle](../spec-loop-plan-task/task-file-path-guidance.md#task-states)
+  rules for the applicable task-file actions. For an authorized diagram
+  edit, follow its [diagram requirements](../spec-loop-plan-task/task-file-path-guidance.md#diagrams)
+  and read [diagram syntax guidance](../spec-loop-plan-task/diagram-syntax-guidance.md)
+  before revising or checking syntax or planned-change markers. Apply the
+  [glossary diagram rules](../spec-loop-write-glossary/glossary-format.md#diagram-rules)
+  if the authorized edit affects a task visual glossary.
+- On the chat-only path, use
+  [Chat-only task revisions](../spec-loop-plan-task/chat-only-path-guidance.md#chat-only-task-revisions)
+  when recording authorized changes to the task.
+- Use [spec-loop-write-readable-tests/SKILL.md](../spec-loop-write-readable-tests/SKILL.md)
+  before writing or changing automated tests. Apply the
+  [Spec Loop verification guidance](../spec-loop-write-readable-tests/spec-loop-task-verification.md)
+  when checking verification or aligning Test specification anchors.
+- For approved document actions, use the
+  [living project document rules](../spec-loop-plan-task/common-task-guidance.md#living-project-documents),
+  [spec-loop-write-adr/SKILL.md](../spec-loop-write-adr/SKILL.md) for ADRs,
+  and [spec-loop-write-glossary/SKILL.md](../spec-loop-write-glossary/SKILL.md)
+  for an AsciiDoc project glossary.
+- At the completion checkpoint, apply
+  [Keep each explanation in one place](../spec-loop-plan-task/common-task-guidance.md#keep-each-explanation-in-one-place).
 
-The path companion defines the active path mechanics, including
-chat-only recovery or promotion or the task-file move into `review`.
-
-If the current increment is unclear, do not use this skill. Return to
-[spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md).
+If a route returns to PLAN, read
+[spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md) and the
+required guidance for that planning path before changing the plan. For
+task-file work that requires renewed approval, use
+[spec-loop-prepare-execution-approval/SKILL.md](../spec-loop-prepare-execution-approval/SKILL.md)
+and wait for the User's approval before resuming implementation.

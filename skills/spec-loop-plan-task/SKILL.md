@@ -160,12 +160,13 @@ Use the task format for the chosen form. Cover scope, final decisions,
 research, constraints, Design, review expectations, and verification.
 This applies to implementation and investigation tasks.
 
-Use the shared task guidance from
-[common-task-guidance.md](common-task-guidance.md).
+Use [common-task-guidance.md](common-task-guidance.md) on either path.
+Read [readiness-guidance.md](readiness-guidance.md) when checking task
+readiness, not when starting to draft.
 
-Before drafting or revising `Test specification`, follow
+For Test specification work, follow
 [spec-loop-write-readable-tests/SKILL.md](../spec-loop-write-readable-tests/SKILL.md)
-for testing guidance.
+and its [Spec Loop verification guidance](../spec-loop-write-readable-tests/spec-loop-task-verification.md).
 
 ## Planning-form-specific handling
 
@@ -181,8 +182,14 @@ task-file planning form before continuing.
 ### Task-file
 
 When this planning form is in use:
-- read [task-file-path-guidance.md](task-file-path-guidance.md) fully;
-- use it together with [common-task-guidance.md](common-task-guidance.md);
+- read [task-file-path-guidance.md](task-file-path-guidance.md) fully
+  with [common-task-guidance.md](common-task-guidance.md);
+- read [diagram-syntax-guidance.md](diagram-syntax-guidance.md) before
+  writing, revising, or checking diagram syntax or planned-change markers;
+- apply the [glossary diagram rules](../spec-loop-write-glossary/glossary-format.md#diagram-rules)
+  when working on a task visual glossary;
+- use [spec-loop-compact-task-file/SKILL.md](../spec-loop-compact-task-file/SKILL.md)
+  under the [Task Compaction conditions](task-file-path-guidance.md#task-compaction);
 - create or update the active task file before EXECUTION starts; and
 - use `tasks/` as the default task directory when project
   instructions do not define one.
@@ -192,7 +199,8 @@ apply the rule above: fully plan only the current task, or the
 current subtask plus required shared context when subtasks are in
 use.
 
-Before requesting execution approval for task-file work, use
+Before presenting task-file work for evaluation or asking for approval
+to implement or investigate, use
 [spec-loop-prepare-execution-approval/SKILL.md](../spec-loop-prepare-execution-approval/SKILL.md).
 
 ## ADR routing

@@ -1,12 +1,8 @@
 # Execution-approval guidance for task-file work
 
-This file is the authoritative source for task-file review readiness,
-execution-approval-seeking behavior, readiness checks, diagram-first
-presentation, duplication removal, and response rules for task-file
-implementation and investigation work.
-
-It reuses the full `spec-loop-plan-task` bundle for shared workflow
-conventions.
+This file defines the task-file readiness loop and the user-facing
+review and implementation or investigation approval gate. Shared task
+requirements stay in the planning guidance.
 
 Optional compact examples:
 - [examples/example-task-session-state-boundary.md](examples/example-task-session-state-boundary.md)
@@ -16,16 +12,13 @@ Use the examples as pattern collections, not as required task size.
 
 ## 1. Source of truth
 
-Refresh the relevant `spec-loop-plan-task` bundle requirements in the
-active context.
+Use the active task or active subtask and its required shared context.
+Update the same task file; do not create another task artifact or a
+pre-execution status. Check later subtasks only for the work breakdown;
+do not expand them or require them to be ready.
 
-Use the active task or active subtask as the controlling specification
-for the current increment. Re-read only the current increment and the
-sections that control approval readiness. Do not inflate future
-subtasks.
-
-Capture any new readiness-check decisions in the same task so it stays
-internally consistent.
+Use the required guidance listed in [SKILL.md](SKILL.md). Record new
+readiness-check decisions in the active task so it stays consistent.
 
 ## 2. Allowed user-facing outcomes
 
@@ -126,153 +119,26 @@ Check that the task records the User's decisions correctly and agrees with
 relevant project documents. Apply
 [Keep each explanation in one place](../spec-loop-plan-task/common-task-guidance.md#keep-each-explanation-in-one-place).
 
-## 4. Research and Design review-preparation rules
+## 4. Research and Design review preparation
 
-Make the Research and Design sections reviewer-friendly without losing
-planning precision.
-
-For diagram, non-diagram-text, and ordering rules in **Research** and
-**Design**, follow [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md)
-as the source of truth.
-
-During approval preparation, apply those rules to both main-task and
-subtask **Research** and **Design** sections. They do not override the
-task context hygiene rules against duplication across task and subtask
-levels.
-
-Include PlantUML displayed-text escape rules for Creole markup in that
-check: when a sequence is intended as displayed diagram text and would
-otherwise match Creole markup, escape it with `~`; for example, use
-`~--` instead of raw `--` for a literal dash pair in diagram text. Do
-not apply displayed-text escaping to PlantUML syntax.
-
-Approval is blocked if those rules are violated.
-
-Preferred review surface:
-- diagrams first for structure, boundaries, and interaction; and
-- compact supporting inventories only where diagrams are weak.
-
-Canonical ownership by information kind:
-- non-diagrammable design decisions and approvals -> compact decision
-  lists;
-- diagrammable content in **Research** and **Design** -> diagrams;
-- exact external identifiers or other precise inventories the diagram
-  cannot carry clearly -> compact lists or tables; and
-- unresolved questions and remaining gaps -> explicit gap lists.
-
-Draft scaffolding may exist temporarily, but the approval-prepared task
-should remove or shrink duplicated content. Before approval seeking,
-use [spec-loop-compact-task-file/SKILL.md](../spec-loop-compact-task-file/SKILL.md) when needed, then resume
-this skill.
-
-The Design section prepared for approval must contain no placeholders.
-Do not leave role stand-ins, candidate names, temporary labels,
-abstract aliases, or generic structural placeholders in Design
-non-diagram text, diagrams, tables, or lists. If an exact intended
-target name is not yet known, approval-seeking is blocked.
-
-Keep both a diagram and a table only when each adds distinct value. If
-a table only restates the diagram, remove it or reduce it to the exact
-information the diagram cannot carry cleanly.
-
-If a class diagram exists, review-relevant methods and fields of
-displayed types must appear in it, not only in non-diagram text,
-lists, or tables. Text blocks such as `X contract:` or `Y fields:` are
-duplication unless they add information the diagram cannot carry
-cleanly.
-
-Approval is blocked if those members are missing from the class diagram
-or removal annotations violate the task-file path's
-[planned-change rules](../spec-loop-plan-task/task-file-path-guidance.md#planned-changes-in-design-class-diagrams).
-
-Approval is blocked if any PlantUML class diagram violates the
-class-diagram packaging rules from
-[spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md),
-including missing `set separator none`, zero or multiple top-level
-package blocks, package blocks outside the single outer package tree,
-or connector endpoints not declared inside that package tree.
+Check the current increment and its required task-level diagrams against
+both the [diagram requirements](../spec-loop-plan-task/task-file-path-guidance.md#diagrams)
+and the [syntax guidance](../spec-loop-plan-task/diagram-syntax-guidance.md).
+Check required diagram content, planned-change markers, packages,
+displayed-text escaping, and the ordering of related prose. Any
+applicable violation blocks approval; fix it through the readiness loop.
+Keep every diagram and its detail when removing duplicated prose.
 
 ## 5. Readiness checks
 
-Before showing the task to the user for evaluation or seeking
-execution approval, check at least these items for the current
-increment:
-- the task is the correct active artifact and the current increment is
-  clear;
-- the work kind is clear: implementation work or investigation work;
-- `Research`, `Scenario` and `Glossary` when required, `Design`, and
-  `Test specification` are complete enough for the current increment;
-- implementation additions have a researched need under the Design
-  rules in [common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md);
-  complete diagrams and exact names alone do not establish that need;
-- for implementation work:
-  - Research identifies relevant documents/sections, any project glossary,
-    and the document list if the project uses one;
-  - Design lists affected documents, readers/purpose, and specific changes,
-    or `Living project documents: None affected` supported by Research;
-  - document actions meet the [document rules](../spec-loop-plan-task/common-task-guidance.md#living-project-documents);
-    resolve missing actions and unclear document needs before approval;
-- for implementation work, when an `Implementation notes` section is
-  present, it describes the current implementation state and is clearly
-  distinguishable from the current target-state plan; approval is
-  blocked if it is stale or if it presents target-only content as
-  already implemented;
-- for investigation work, Scope states the investigation boundary and
-  expected output, Constraints forbid shipping product, test, build,
-  config, runtime, or coupled documentation changes, Research records
-  starting evidence and known facts, Design describes the investigation
-  approach, Test specification is `N/A` unless explicit checks are
-  needed, and `Findings` is absent before execution;
-- approval preparation has completed the pre-approval term-reduction,
-  term-classification, and glossary-repair pass required by
-  [spec-loop-plan-task/scenario-and-glossary-guidance.md](../spec-loop-plan-task/scenario-and-glossary-guidance.md),
-  and has recorded the result by repairing canonical sections rather
-  than by
-  adding a separate classification table unless the User asked for
-  one;
-- approval is blocked if coined terms remain where existing canonical
-  terms or ordinary prose would preserve review-relevant precision;
-- approval is blocked when a proposed glossary term is semantically
-  identical to an existing abstraction unless the task reuses its
-  current name or Design includes a refactoring proposal naming the
-  current abstraction, target term, and intended rename or
-  restructuring;
-- approval is blocked if any new review-relevant term introduced in
-  `Design`, diagrams, or `Test specification` remains unclassified or
-  ambiguously classified;
-- qualifying shared domain terms appear in `Scenario` and, when they
-  are a delta for the current increment, in task `Glossary`;
-  qualifying exact external technical terms appear in task `Glossary`
-  when the exact external type or API is part of the reviewed
-  contract; approval is blocked if required canonical repairs are
-  missing;
-- for implementation work, internal implementation terms are not used
-  in `Scenario`, task `Glossary`, or behavior-level diagrams and
-  prose;
-- no unresolved essential doubts remain about scope, behavior,
-  constraints, naming, or structural boundaries;
-- the approval-preparation rules in section 4 and all applicable
-  Research, Design, and diagram requirements from the
-  `spec-loop-plan-task` bundle are satisfied at the correct main-task
-  or subtask level;
-- when task `Glossary` is present, its focused Mermaid visual glossary
-  is in sync with the text glossary; approval is blocked if they
-  diverge, including disagreement, omission, or stale mismatch, on
-  terms, relationships, boundaries, actors, or flows;
-- markdown structure is renderer-safe under the Task-file
-  Constitution formatting rules, especially in list-item sections that
-  contain fenced blocks;
-- the active task file's current main-task/subtask structure is a good
-  fit for the current increment;
-- for a no-subtask implementation task, approval preparation has
-  verified that one-piece structure is clearly right, or the User
-  already rejected the relevant rewrite for this work item;
-- initial backlog tasks and subtasks created by
-  [spec-loop-plan-work-breakdown/SKILL.md](../spec-loop-plan-work-breakdown/SKILL.md)
-  are excluded from current-increment readiness checks until they
-  become current;
-- work breakdown checks use
-  [spec-loop-plan-work-breakdown/SKILL.md](../spec-loop-plan-work-breakdown/SKILL.md).
+Before showing task-file work for evaluation or requesting approval,
+read and apply the [shared readiness checklist](../spec-loop-plan-task/readiness-guidance.md)
+and the diagram checks above. An unresolved material decision blocks
+approval; use the readiness loop to resolve it or report the blocker.
+For task decomposition, apply the ask-first rule in the readiness loop:
+seek approval only when the current structure is clearly suitable or
+when the User has declined the relevant rewrite and the other checks
+pass.
 
 ## 6. Diagram choice
 
@@ -288,28 +154,3 @@ review faster and clearer.
 
 When a compact identifier list is enough, do not turn it into a second
 structural artifact.
-
-## 7. Interaction with `spec-loop-plan-task`
-
-`spec-loop-plan-task` owns first classification, planning-form
-selection, and task drafting. This skill is its user-facing review and
-approval-seeking companion.
-
-That means:
-- do not replace `spec-loop-plan-task`;
-- do not duplicate `spec-loop-plan-task`,
-  [common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md), or task-file path guidance ownership
-  here; and
-- add only the approval-preparation delta.
-
-After execution approval, post-approval handling depends on work kind:
-- implementation work uses
-  [spec-loop-implementation-flow/SKILL.md](../spec-loop-implementation-flow/SKILL.md);
-- investigation work stays under the `spec-loop-plan-task` task-file
-  path: perform only the approved investigation, record final output in
-  `Findings`, satisfy any `Test specification`, and move the task or
-  subtask to `review`.
-
-If new structural decisions emerge during readiness checking, update
-the task in place and keep the conversation in PLAN until the gaps are
-resolved.
