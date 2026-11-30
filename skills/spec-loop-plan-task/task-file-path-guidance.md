@@ -387,10 +387,13 @@ using them.
   rules against duplication across task and subtask levels.
 - In **Research** and **Design**, diagrams are primary because they
   are compact. No notes or legends inside diagrams.
-- Whatever can be expressed clearly in a diagram without notes or
-  legends belongs only in the diagram; non-diagram text, lists, and
-  tables there may cover only what cannot be expressed clearly that
-  way.
+- When writing or revising **Research** or **Design**, do not narrate
+  what a diagram already shows. Keep the diagram and all its detail
+  intact when shortening prose.
+- Put what can be expressed clearly without notes or legends in the
+  diagram. Use non-diagram text, lists, and tables for rules, exact
+  contracts, exceptions, and other details the diagram cannot express
+  clearly.
 - If non-diagram text explains a specific diagram or diagram group,
   use this local order:
   - relevant diagram or diagram group;
