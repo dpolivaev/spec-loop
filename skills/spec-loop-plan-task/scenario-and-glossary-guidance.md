@@ -1,29 +1,30 @@
 # Scenario and Glossary Guidance
 
-This file applies only after [common-task-guidance.md](common-task-guidance.md) has already
-established that the current task needs `Scenario` or `Glossary`, or
-that the current subtask does when the task uses subtasks.
+Use this file to check new terms needed to review `Design`, diagrams,
+or `Test specification`, even if the task has no `Scenario` or `Glossary`.
+Use the drafting rules only for sections required by
+[common-task-guidance.md](common-task-guidance.md).
 
 For chat-only tasks, put Scenario, Glossary, and Research content in
 Scope. Follow the content rules below without adding task sections or
 subsections. Rules for separate sections and their order apply only to
 task files.
 
-This file covers only the extra drafting guidance. It does not repeat:
+This file covers the term check and extra drafting guidance. It does not repeat:
 - when these sections are required;
 - task section order; or
 - project glossary action timing.
 
 ## Working method
 
-1. Draft `Scenario` first.
+1. If `Scenario` is required, draft it first.
 2. If `Glossary` is present or becomes required, draft or update it
    using the `Glossary drafting` rules below.
-3. Before approval seeking, complete the term-reduction,
-   term-classification, and glossary-repair pass defined in `Glossary
-   drafting`.
-4. Re-read `Scenario`, `Glossary`, `Research`, `Design`, and `Test
-   specification` together and remove term drift.
+3. Before seeking approval, check new terms using the `Glossary drafting`
+   rules below, even if neither section is present. Add or update `Scenario`
+   and `Glossary` only when the rules require them.
+4. Re-read the applicable `Scenario`, `Glossary`, `Research`, `Design`, and
+   `Test specification` content together and remove term drift.
 
 ## Scenario drafting
 

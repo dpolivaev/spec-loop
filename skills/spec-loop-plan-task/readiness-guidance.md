@@ -17,12 +17,12 @@ EXECUTION, check the current increment and its required shared context:
 - Apply the rules for [living documents](common-task-guidance.md#living-documents),
   including Research and Design requirements. Any `Implementation notes`
   describe the current implementation, not the target state.
-- Check whether Scenario or Glossary is required, including whether new
-  review-relevant terms appear in Design, diagrams, or Test specification.
-  When required, follow the
+- Check every new term needed to review Design, diagrams, or Test
+  specification using the
   [Scenario and Glossary guidance](scenario-and-glossary-guidance.md),
-  complete its term-reduction, classification, and glossary-repair pass,
-  and check that any required visual glossary matches its text.
+  even if neither Scenario nor Glossary is present. Check whether those
+  sections are required and that any required visual glossary matches
+  its text.
 - Follow the [verification requirements](../spec-loop-write-readable-tests/spec-loop-task-verification.md)
   and the applicable [formatting rules](common-task-guidance.md#formatting), including fenced
   blocks nested under task sections. On the task-file path also check the

@@ -275,10 +275,11 @@ superseding a project glossary is living document work. Create
 or supersede one only when approved by the User, project instructions,
 or the task plan.
 
-When a task or subtask needs `Scenario` or `Glossary`, read
-[scenario-and-glossary-guidance.md](scenario-and-glossary-guidance.md) and follow it. Task
-Glossary content is a planning artifact; project glossary actions happen
-only during EXECUTION.
+Read [scenario-and-glossary-guidance.md](scenario-and-glossary-guidance.md)
+when drafting or checking `Scenario` or `Glossary`, or when checking new
+terms needed to review `Design`, diagrams, or `Test specification`. The term
+check applies even if neither section is present. Task Glossary content is
+a planning artifact; project glossary actions happen only during EXECUTION.
 
 ## Related skills
 

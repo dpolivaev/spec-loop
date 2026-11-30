@@ -20,7 +20,8 @@ Use the [shared readiness checklist](../spec-loop-plan-task/readiness-guidance.m
 at the readiness check. Read the following only as applicable:
 
 - [Scenario and Glossary guidance](../spec-loop-plan-task/scenario-and-glossary-guidance.md)
-  when checking Scenario or Glossary, and the
+  when checking Scenario, Glossary, or new terms needed to review Design,
+  diagrams, or Test specification. Use the
   [glossary diagram rules](../spec-loop-write-glossary/glossary-format.md#diagram-rules)
   when checking a task visual glossary.
 - [Diagram syntax guidance](../spec-loop-plan-task/diagram-syntax-guidance.md)
