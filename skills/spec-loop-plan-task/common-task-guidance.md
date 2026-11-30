@@ -383,9 +383,11 @@ confirmed`, `because the user asked`, or `because the user chose it`.
 Record the substantive reason or purpose instead. If none is useful,
 record only the decision.
 
-Keep only final decisions here. Move structural, behavioral,
-contract, and verification consequences into the affected canonical
-sections and diagrams.
+Keep each final clarification decision in `Analysis`, even after `Design`
+or another section reflects it. If a decision changes, update its entry
+rather than keeping a history of the discussion. Specify its structural,
+behavioral, contract, and verification consequences in the affected
+canonical sections and diagrams.
 
 `Analysis` is read together with the other sections:
 - do not repeat `Analysis` points in other narrative text; but
