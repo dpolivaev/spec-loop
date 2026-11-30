@@ -22,11 +22,11 @@ It does not change workflow routes, phases, or approvals.
   pass/fail status in `Test specification`.
 - Each implementation task without subtasks: include explicit
   task-specific verification content using the structure below.
-- For each implementation subtask, specify exact verification anchors
-  and observable assertions at the boundary the subtask delivers. Put
-  assertions that need behavior delivered by a later subtask in that
-  later subtask's `Test specification`. Do not defer verification of
-  behavior the current subtask delivers.
+- For each implementation subtask, name the tests and state what each
+  test must check. Verify the behavior delivered by the current subtask
+  without waiting for later subtasks. If a test needs behavior delivered
+  by a later subtask, put that test in the later subtask's
+  `Test specification`.
 - Run and fix the automated tests and automated checks that implement
   retained or added verification anchors plus any required project-level
   checks before moving a task-file task to `review`, before presenting
