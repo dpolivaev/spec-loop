@@ -14,6 +14,12 @@ EXECUTION, check the current increment and its required shared context:
   User's decisions, and satisfy `AGENTS.md` and the selected path.
   Implementation additions have a researched need. Design has exact
   names and boundaries, not placeholders or unresolved material decisions.
+- For implementation work, compare `Analysis`, when present, with `Design`
+  and `Test specification`. Check that `Design` states what to implement
+  for each final decision that affects implementation, and that `Test
+  specification` states what to check where verification is needed. Check
+  for omissions as well as contradictions. If a decision changes, recheck
+  the affected sections.
 - Apply the rules for [living documents](common-task-guidance.md#living-documents),
   including Research and Design requirements. Any `Implementation notes`
   describe the current implementation, not the target state.

@@ -48,8 +48,14 @@ If no approved task governs a clear current increment, stop and return to
 
 Read the approved Scope, Constraints, Design, Test specification, and
 any other sections or diagrams needed to implement the current increment.
-Do not load the planning bundle at implementation start. Read or use
-these references only when the action applies:
+Implement from `Design` and write tests from `Test specification`. Do not
+repeat the readiness comparison at implementation start. Read `Analysis`
+if you need to understand the decisions and their reasons. If you find a
+gap in `Design` or `Test specification`, pause the affected work and follow
+the applicable implementation route. Do not fill the gap from `Analysis`.
+
+Do not load the planning bundle at implementation start. Read or use these
+references only when the action applies:
 
 - On the task-file path, use the planning companion's
   [task identification](../spec-loop-plan-task/task-file-path-guidance.md#task-file-path-readiness),

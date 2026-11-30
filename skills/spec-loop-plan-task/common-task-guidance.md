@@ -389,13 +389,12 @@ rather than keeping a history of the discussion. Specify its structural,
 behavioral, contract, and verification consequences in the affected
 canonical sections and diagrams.
 
-`Analysis` is read together with the other sections:
-- do not repeat `Analysis` points in other narrative text; but
-- the affected sections and diagrams must still contain names,
-  structures, contracts, lists, tables, diagram content, and test
-  cases when those are the actual consequences of the decision.
-Do not put open questions, options, confidence values, tentative
-assumptions, or transient working notes here.
+Do not repeat the reason for a decision in `Design` or `Test
+specification` unless it is needed to understand what to implement or
+what a test must check. Restate the decision itself where necessary for
+those sections to be complete. Do not put open questions, options,
+confidence values, tentative assumptions, or transient working notes
+in `Analysis`.
 
 When a final clarification decision changes another section or
 diagram, update that section or diagram to reflect the resulting
@@ -406,14 +405,18 @@ own. Clarification workflow and recording procedure belong to
 ### Design
 
 Documents target system: architecture, data structures, data flow,
-interactions, implementation boundaries. Draft from validated
-Research and Scenario behavior, using Glossary when present.
+interactions, implementation boundaries. Draft from starting facts in
+`Research`, final decisions in `Analysis`, and `Scenario` behavior,
+using `Glossary` when present. If drafting exposes an important open
+decision, return to clarification before writing dependent content.
 
 For investigation-only work, Design describes the investigation
 approach instead of a target system change.
 
-For implementation work, Design is the implementation contract. It
-must be reviewable and implementation-ready before execution approval.
+For implementation work, `Design` states what to implement, and `Test
+specification` states what the tests must check. Neither may leave the
+implementer to infer a missing rule or expected result from `Analysis`.
+Both must be ready before execution approval.
 
 Before proposing APIs, components, dependencies, or configuration,
 check existing capabilities. Use relevant callers, writers, readers,
