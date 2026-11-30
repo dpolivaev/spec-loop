@@ -223,7 +223,7 @@ it before continuing:
 - the work breakdown contains a non-releasable implementation
   subtask and you did not explicitly opt out,
 - implementation changes are made without verification evidence,
-- it omits a required living-project-document action from planning or
+- it omits a required living document action from planning or
   review, or misses a required task status update or ignore rule,
 - the assistant's final response does not match the actual changed
   files,
@@ -266,7 +266,7 @@ Please write `README.md` for this repository based on the project brief.
 Include the project brief verbatim in the README under a "Project Brief"
 section. The README must clearly describe the game rules, the later CLI
 and UI paths, and the word-list expectations. Keep the README succinct
-and practical. Include a "Living Project Documents" section that lists
+and practical. Include a "Living documents" section that lists
 `glossary.adoc` and the active project instructions file; the README
 itself is implicit.
 
@@ -308,7 +308,7 @@ This is documentation-only work, we do not need a task file for it.
   - exists and captures the project brief requirements,
   - includes the project brief text under `Project Brief`,
   - lists `glossary.adoc` and the active project instructions file as
-    living project documents.
+    living documents.
 - `glossary.adoc`:
   - exists and defines the canonical project terms from the brief,
   - uses wording consistent with the brief so later tasks can reuse it.
@@ -760,7 +760,7 @@ small project now and for modest CLI growth later.
 Also record the practical verification command for checking the CLI help
 or basic option parsing path.
 
-Update the "Living Project Documents" section in `README.md` to include
+Update the "Living documents" section in `README.md` to include
 `architecture-decisions/` as the collection for project-wide
 architecture decision records.
 ```
@@ -1016,7 +1016,7 @@ Each step follows the Spec Loop workflow model:
 - You approve or reject implementation explicitly.
 - Only after explicit approval should the assistant make implementation changes.
 - Tasks should include automated tests for their deliverables.
-- A task plans actions for affected living project documents with the
+- A task plans actions for affected living documents with the
   implementation and includes the completed actions in review.
 - Every implementation subtask is releasable and includes both
   implementation and testing.

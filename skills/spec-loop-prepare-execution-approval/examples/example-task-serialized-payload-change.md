@@ -79,7 +79,7 @@ repository. Test anchors show planned verification for that context.
     `acceptsLegacySelectedItemsField` verifies the old field being removed.
     `emitsNormalizedRequestShape`, `rejectsLegacySelectedItemsField`, and
     `ExportRequestStorageTest` do not exist yet.
-  - The living-project-document list in `README.md` includes
+  - The list of living documents in `README.md` includes
     `docs/export-api.md` as the current Export API payload contract. No
     project glossary exists.
 
@@ -136,7 +136,7 @@ repository. Test anchors show planned verification for that context.
   Externally meaningful identifier outside the class diagram:
   - `/api/export` — normalized export request endpoint.
 
-  - **Living project documents:**
+  - **Living documents:**
     - `docs/export-api.md` — Export API contract; `update`: normalized
       payload fields and removal of the legacy request shape.
 

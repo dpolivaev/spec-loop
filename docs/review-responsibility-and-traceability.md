@@ -34,7 +34,7 @@ Together, they enforce at minimum:
 * ADRs and other documentation may stand as their own planning artifacts
   when they are the requested work and no task-file rule overrides
   that.
-* One living-project-document list in project instructions or the root
+* One list of living documents in project instructions or the root
   README when the project has multiple living documents, with entries
   for individual documents or collections.
 * A default approval gate before any code, test, or configuration
@@ -49,10 +49,10 @@ Together, they enforce at minimum:
   three-section task. File-only preparation steps apply only when the
   work uses a task file.
 * Implementation completeness: the approved design is implemented,
-  applicable constraints are met, required living-project-document
+  applicable constraints are met, required living document
   actions are complete, and the test specification is implemented
   unless tests are waived.
-* Review includes each completed living-project-document action, its
+* Review includes each completed living document action, its
   resulting files, and required implementation-note traceability.
 * Traceability discipline: identifiers in commit messages, and
   status/folder consistency where task files are in use.
@@ -264,7 +264,7 @@ A task or subtask is considered done only when:
 * the approved design is fully implemented,
 * the test specification is implemented and passing,
 * any deviations are documented in the active task artifact,
-* required living-project-document actions are complete and included in
+* required living document actions are complete and included in
   review,
 * the user explicitly approves the transition to **done**.
 

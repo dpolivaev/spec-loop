@@ -203,7 +203,7 @@ context, not observations of a real viewer repository.
     `preservesLinesThatFitWithinTerminalWidth` and
     `overlongLinesRaiseRenderingError`; the latter verifies the failure
     behavior being replaced. The truncation case does not exist yet.
-    The living-project-document list is in `README.md`; no listed
+    The list of living documents is in `README.md`; no listed
     document is affected, and no project glossary
     exists.
 
@@ -211,7 +211,7 @@ context, not observations of a real viewer repository.
   Truncate rendered lines to the available width before display and
   add one regression test.
 
-  - **Living project documents:** None affected
+  - **Living documents:** None affected
 
 - **Test specification:**
   - **Automated tests:**
@@ -239,7 +239,7 @@ Task changes:
   Truncate only the rendered line width. Do not change content before
   color formatting. Add one regression test.
 
-  - **Living project documents:** None affected
+  - **Living documents:** None affected
 ```
 
 ## Example: non-trivial follow-up after a reviewed task-file task

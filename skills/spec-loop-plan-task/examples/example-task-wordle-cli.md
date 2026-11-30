@@ -149,7 +149,7 @@ PlantUML writing hints:
     gameplay methods, already exist.
   - `GameEngineTest` already covers repeated-letter scoring through
     `scoresRepeatedLettersWithoutExceedingAnswerOccurrences`.
-  - The living-project-document list is in `README.md`; no listed
+  - The list of living documents is in `README.md`; no listed
     document is affected, and no project glossary exists.
 
 - **Analysis:**
@@ -314,7 +314,7 @@ PlantUML writing hints:
   - `--wordlist`
   - `--attempts`
 
-  - **Living project documents:** None affected
+  - **Living documents:** None affected
 
 - **Test specification:**
   - **Automated tests:**

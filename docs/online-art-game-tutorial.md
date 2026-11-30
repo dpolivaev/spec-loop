@@ -226,7 +226,7 @@ it before continuing:
 - the work breakdown contains a non-releasable implementation
   subtask and you did not explicitly opt out,
 - implementation changes are made without verification evidence,
-- it omits a required living-project-document action from planning or
+- it omits a required living document action from planning or
   review, or misses a required task status update or ignore rule,
 - the assistant's final response does not match the actual changed
   files,
@@ -272,9 +272,9 @@ Include the project brief verbatim in the README under a "Project Brief"
 section. The README must preserve the AIC attribution requirements from
 the brief and clearly describe the two parts (museum overview page +
 Progressive Timeline game), the core rules, and the leaderboard sorting.
-Keep the README succinct and practical. Include a "Living Project
-Documents" section that lists `glossary.adoc` and the active project
-instructions file; the README itself is implicit.
+Keep the README succinct and practical. Include a "Living documents"
+section that lists `glossary.adoc` and the active project instructions
+file; the README itself is implicit.
 
 Also create `glossary.adoc` from the approved project brief. It should
 define the canonical project terms needed for this tutorial and keep
@@ -314,7 +314,7 @@ This is documentation-only work, we do not need a task file for it.
   - Exists and captures the project brief requirements.
   - Includes the project brief text under "Project Brief".
   - Lists `glossary.adoc` and the active project instructions file as
-    living project documents.
+    living documents.
 - `glossary.adoc`:
   - Exists and defines the canonical project terms from the brief.
   - Uses wording consistent with the brief so later tasks can reuse it.
@@ -497,7 +497,7 @@ Record one final choice with rationale. In the same ADR:
   clean, reviewable design
 - mark persistence as out of scope and deferred to the leaderboard work
 
-Update the "Living Project Documents" section in `README.md` to include
+Update the "Living documents" section in `README.md` to include
 `architecture-decisions/` as the collection for project-wide
 architecture decision records.
 ```
@@ -852,7 +852,7 @@ Each step follows the Spec Loop workflow model:
 - Only after explicit approval should the assistant make implementation changes
   (code/tests/config/runtime assets).
 - Tasks should include automated tests for their deliverables.
-- A task plans actions for affected living project documents with the
+- A task plans actions for affected living documents with the
   implementation and includes the completed actions in review.
 - In large implementation steps, ask the assistant to decompose work into
   smaller implementation subtasks before detailed design and execution

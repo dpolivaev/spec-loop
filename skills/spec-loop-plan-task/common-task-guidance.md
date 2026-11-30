@@ -323,7 +323,7 @@ terms not needed to explain project rules, behavior, or subsystem
 boundaries.
 
 If this task creates, updates, or supersedes the project glossary:
-- list that action under `Living project documents` in Design; and
+- list that action under `Living documents` in Design; and
 - complete it during EXECUTION.
 
 If a project glossary action would change approved meaning rather than
@@ -422,9 +422,9 @@ or responsibility in Design. Do not invent future requirements or
 remove required compatibility. Explain review-relevant choices, not
 every local implementation detail.
 
-#### Living project documents
+#### Living documents
 
-Follow [SKILL.md](SKILL.md#living-project-documents) and the project's
+Follow [SKILL.md](SKILL.md#living-documents) and the project's
 choice of documents.
 
 For an implementation task without subtasks, or for the current
@@ -433,18 +433,18 @@ implementation subtask:
   and the document list if the project uses one; and
 - Design uses one of the exact nested forms below.
 
-When no living project document is affected:
+When no living document is affected:
 
 ```md
 - **Design:**
-  - **Living project documents:** None affected
+  - **Living documents:** None affected
 ```
 
 When document actions are required:
 
 ```md
 - **Design:**
-  - **Living project documents:**
+  - **Living documents:**
     - `<path or paths>` — `<readers and purpose>`; `<action>`:
       `<what explanation or instruction needs to change and how>`.
 ```
@@ -466,10 +466,10 @@ Follow each document's format and lifecycle rules. Use
 [spec-loop-write-glossary/SKILL.md](../spec-loop-write-glossary/SKILL.md) for
 Spec Loop AsciiDoc project glossaries.
 
-On the task-file path, place `Living project documents` after Design
+On the task-file path, place `Living documents` after Design
 diagrams and related text.
 
-If required living-project-document work is missing from the plan,
+If required living document work is missing from the plan,
 return to PLAN, update the task, get approval, and continue.
 
 For externally observable or supported-contract behavior, including UI
@@ -548,7 +548,7 @@ task changes test infrastructure.
 Design must specify the complete target contract, including request and
 response structures and enums for changed tools, APIs, and serialized
 payloads. A contract specification the project keeps current as the
-contract changes is a [living project document](SKILL.md#living-project-documents).
+contract changes is a [living document](SKILL.md#living-documents).
 
 For unchanged details already defined exactly in an existing specification,
 link directly to the relevant section or entry. If a direct link is

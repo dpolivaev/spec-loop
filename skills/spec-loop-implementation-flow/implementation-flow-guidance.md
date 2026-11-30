@@ -31,7 +31,7 @@ Implementation-start checklist:
 - do not make implementation edits outside the approved design
   boundary unless this guidance or the User explicitly authorizes
   them;
-- complete every `Living project documents` action in the current
+- complete every `Living documents` action in the current
   increment;
 - if `Implementation notes` are later needed, use only the fixed
   subheadings `Interpretations`, `Tradeoffs`, and `Open questions`;
@@ -83,7 +83,7 @@ approved contract or needs redesign.
 Return to PLAN when the change affects any of the following:
 - approved scope;
 - business behavior or scenario contract;
-- `Living project documents` omits a required action, or an approved
+- `Living documents` omits a required action, or an approved
   document action or its required content must change;
 - approved `Glossary` meaning, shared domain terms, or glossary usage
   constraints;
@@ -183,8 +183,8 @@ container, or case split/merge structure. If any of those changes,
 treat it as a Test specification or Design change and use the
 applicable implementation-time route.
 
-Complete each `Living project documents` action in Design, following
-[common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md#living-project-documents) and the project's document choices. For ADRs, use
+Complete each `Living documents` action in Design, following
+[common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md#living-documents) and the project's document choices. For ADRs, use
 [spec-loop-write-adr/SKILL.md](../spec-loop-write-adr/SKILL.md). For project glossary
 actions, preserve existing shared meaning and apply only approved task
 `Glossary` changes.
@@ -320,7 +320,7 @@ Before reaching `review`, ensure that:
 - if task `Glossary` is present, `Design`, `Test specification`, and
   any project glossary file changes still match its approved terms;
 - when presenting work for User review, list each completed
-  living-project-document action and its resulting file or files, or
+  living document action and its resulting file or files, or
   state `None affected`;
 - the mandatory `Implementation notes` check has been performed;
 - when relevant `Implementation notes` content exists,

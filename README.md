@@ -19,7 +19,7 @@ either blocks change or gets ignored.
 Spec Loop avoids both: write the next small spec, review it, then implement it
 with tests. Keep the spec local to the next step. Repeat until done.
 
-Living project documents record current specifications, contracts,
+Living documents record current specifications, contracts,
 architecture, operations, shared language, and decisions. Spec Loop plans
 changes to affected documents with the code, completes them in the same
 increment, and includes them in review. Spec Loop does not require a project
@@ -43,9 +43,9 @@ agent must still ask before starting the work.
 
 Spec Loop is a framework of reusable skills.
 
-## Living Project Documents
+## Living documents
 
-This section is this project's authoritative living-project-document list.
+This section is this project's authoritative list of living documents.
 `README.md` is implicit because it contains the list.
 
 - [`AGENTS.md`](AGENTS.md) — project instructions; repository-wide agent

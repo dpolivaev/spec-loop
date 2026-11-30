@@ -20,8 +20,7 @@ Spec Loop follows this workflow:
 - **execute implementation** - after execution approval for
   implementation work on either planning path,
   [spec-loop-implementation-flow](../skills/spec-loop-implementation-flow/) governs
-  code, tests, and approved actions for affected living project
-  documents.
+  code, tests, and approved actions for affected living documents.
 - **execute investigation** - after execution approval for
   investigation work, the active task records reviewed output in
   `Findings` for task-file work or `Scope` for chat-only work, then is
@@ -162,7 +161,7 @@ the same job or the same lifetime.
   research, review, implementation, and testing for that scope. When
   needed, they may also include `Scenario` and task `Glossary`
   sections.
-- Living project documents capture current truth that should remain
+- Living documents capture current truth that should remain
   useful after the task is accepted. They include specifications, API
   contracts, architecture and operations documents, current ADRs, and
   project glossaries. ADRs preserve durable decisions and their
@@ -175,7 +174,7 @@ the same job or the same lifetime.
   they may also produce GitHub-friendly Mermaid variants for sharing
   the review.
 
-Spec Loop does not require a project to have living project documents.
+Spec Loop does not require a project to have living documents.
 When none are otherwise needed, the project does not need to create
 documents or a list for workflow compliance.
 
@@ -188,11 +187,11 @@ living documents. Refer to tasks by their title as plain text, as required
 by the [task-file guidance](../skills/spec-loop-plan-task/task-file-path-guidance.md#1-task-files).
 Combining or removing documents requires explicit approval, preservation of
 needed explanations and required history, and checked links. Follow the
-[document rules](../skills/spec-loop-plan-task/common-task-guidance.md#living-project-documents), including ADR lifecycle rules.
+[document rules](../skills/spec-loop-plan-task/common-task-guidance.md#living-documents), including ADR lifecycle rules.
 
 Historical task files do not need to be kept mutually consistent
 across time. The active task artifact, however, should stay aligned
-with applicable living project documents and implemented code for its
+with applicable living documents and implemented code for its
 scope.
 
 If a project maintains a technical design document, its purpose is to

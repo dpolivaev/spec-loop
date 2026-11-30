@@ -98,7 +98,7 @@ This repository currently ships these skills:
    - the optional existing-change review skill for pull requests,
      merge requests, branch diffs, commit ranges, local branch changes,
      or agent-written code the user wants reviewed; high-level
-     assessments check required living-project-document actions, and
+     assessments check required living document actions, and
      file-wise walk-through mode explains the changed files;
    - both modes require security evaluation during inspection
      and an explicit `Security evaluation` section covering inspected
@@ -157,8 +157,7 @@ This repository currently ships these skills:
    * **[skills/spec-loop-plan-task/common-task-guidance.md](../skills/spec-loop-plan-task/common-task-guidance.md)**
      defines the full no-subtask task form, shared section semantics,
      readiness rules, formatting, and task rules for
-     the project list and for project glossaries and other living
-     project documents.
+     the project list and for project glossaries and other living documents.
    * **[skills/spec-loop-write-readable-tests/SKILL.md](../skills/spec-loop-write-readable-tests/SKILL.md)**
      selects test design and writing guidance and Spec Loop
      task-recording and readiness rules. The invoking workflows still

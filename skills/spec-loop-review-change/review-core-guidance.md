@@ -187,7 +187,7 @@ Use these criteria where they help:
   purpose, not the review's purpose;
 - `Implementation`: whether the change realizes that behavior
   coherently, completely, and safely, including wiring, integration,
-  and required actions for affected living project documents;
+  and required actions for affected living documents;
 - `Verification`: whether tests, examples, schema output, generated
   output, or other evidence cover the changed behavior strongly enough;
   and

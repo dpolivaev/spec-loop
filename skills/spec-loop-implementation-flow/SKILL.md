@@ -69,7 +69,7 @@ these references only when the action applies:
   [Spec Loop verification guidance](../spec-loop-write-readable-tests/spec-loop-task-verification.md)
   when checking verification or aligning Test specification anchors.
 - For approved document actions, use the
-  [living project document rules](../spec-loop-plan-task/common-task-guidance.md#living-project-documents),
+  [living document rules](../spec-loop-plan-task/common-task-guidance.md#living-documents),
   [spec-loop-write-adr/SKILL.md](../spec-loop-write-adr/SKILL.md) for ADRs,
   and [spec-loop-write-glossary/SKILL.md](../spec-loop-write-glossary/SKILL.md)
   for an AsciiDoc project glossary.

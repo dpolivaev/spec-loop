@@ -218,7 +218,7 @@ If ADR work is part of a larger implementation change, keep it in
 that task and use [spec-loop-write-adr/SKILL.md](../spec-loop-write-adr/SKILL.md) during
 EXECUTION.
 
-## Living project documents
+## Living documents
 
 The project decides which living documents it needs. README can list them
 with links and a short purpose. Choose documents for what their human or
@@ -238,9 +238,9 @@ existing redundancy will be removed.
 
 Use an existing `glossary.adoc` or `glossary.md` for shared language, even
 without a document list. Combining or removing documents follows
-[common-task-guidance.md](common-task-guidance.md#living-project-documents).
+[common-task-guidance.md](common-task-guidance.md#living-documents).
 
-A living-project-document action does not by itself require a task.
+A living document action does not by itself require a task.
 Include required actions in the same increment as the implementation.
 For task-based work, record the check in Research (or Scope for
 chat-only work) and list the actions in Design. For `taskless`
@@ -271,7 +271,7 @@ When approved work changes, clarifies, or implements shared domain
 terms, record required task Glossary content in its own task-file
 section or in chat-only Scope. If an existing project glossary is
 affected, plan its update in the same increment. Creating, updating, or
-superseding a project glossary is living-project-document work. Create
+superseding a project glossary is living document work. Create
 or supersede one only when approved by the User, project instructions,
 or the task plan.
 

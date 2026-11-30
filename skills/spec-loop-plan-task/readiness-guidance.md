@@ -14,7 +14,7 @@ EXECUTION, check the current increment and its required shared context:
   User's decisions, and satisfy `AGENTS.md` and the selected path.
   Implementation additions have a researched need. Design has exact
   names and boundaries, not placeholders or unresolved material decisions.
-- Apply the rules for [living project documents](common-task-guidance.md#living-project-documents),
+- Apply the rules for [living documents](common-task-guidance.md#living-documents),
   including Research and Design requirements. Any `Implementation notes`
   describe the current implementation, not the target state.
 - Check whether Scenario or Glossary is required, including whether new

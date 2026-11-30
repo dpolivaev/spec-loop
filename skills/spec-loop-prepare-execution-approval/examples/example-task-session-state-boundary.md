@@ -54,7 +54,7 @@ repository. Test anchors show planned verification for that context.
     verifies the persisted background path being removed. The
     background-completion case and `BackgroundSessionFailureTest` do
     not exist yet.
-  - The living-project-document list is in `README.md`; no listed
+  - The list of living documents is in `README.md`; no listed
     document is affected, and no project glossary exists.
 
 - **Design:**
@@ -140,7 +140,7 @@ repository. Test anchors show planned verification for that context.
   - `visibleSessions.json`
   - `backgroundExportEnabled`
 
-  - **Living project documents:** None affected
+  - **Living documents:** None affected
 
 - **Test specification:**
   - **Automated tests:**
