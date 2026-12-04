@@ -59,7 +59,7 @@ Keep the task file aligned with the current final clarification
 state, including the `Analysis` section and every affected canonical
 section. Record each confirmed decision soon after the User confirms
 it, in the same turn, as
-[spec-loop-clarify-task/SKILL.md](../spec-loop-clarify-task/SKILL.md#where-to-store-the-result)
+“Where to store the result” in [spec-loop-clarify-task/SKILL.md](../spec-loop-clarify-task/SKILL.md#where-to-store-the-result)
 requires, and always sync before clarification returns control to
 another workflow.
 
@@ -463,5 +463,7 @@ For task-file subtasks:
 - Each implementation subtask: follow the shared Test specification
   structure and verification-anchor rules from
   [spec-loop-write-readable-tests/SKILL.md](../spec-loop-write-readable-tests/SKILL.md).
-- Apply the shared [execution and review-readiness requirements](../spec-loop-write-readable-tests/spec-loop-task-verification.md#task-requirements)
+- Apply the shared execution and review-readiness requirements under
+  “Task requirements” in
+  [spec-loop-write-readable-tests/spec-loop-task-verification.md](../spec-loop-write-readable-tests/spec-loop-task-verification.md#task-requirements)
   to each implementation subtask before moving it or its task to `review`.

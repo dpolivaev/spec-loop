@@ -7,9 +7,9 @@ Use it with the shared core in
 [implementation-flow-guidance.md](implementation-flow-guidance.md).
 For task-file identification, lifecycle changes, and task-scoped
 commits, read the applicable sections of the planning companion:
-[Task-file path readiness](../spec-loop-plan-task/task-file-path-guidance.md#task-file-path-readiness),
-[Task Artifacts and Administration](../spec-loop-plan-task/task-file-path-guidance.md#task-artifacts-and-administration),
-and [Task States](../spec-loop-plan-task/task-file-path-guidance.md#task-states).
+“Task-file path readiness” in [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md#task-file-path-readiness),
+“Task Artifacts and Administration” in [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md#task-artifacts-and-administration),
+and “Task States” in [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md#task-states).
 When the task file has or may have subtasks, apply the heading/status
 search rule before selecting the active subtask, claiming lifecycle
 status, or making lifecycle changes.

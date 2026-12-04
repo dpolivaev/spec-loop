@@ -14,27 +14,27 @@ instead.
 ## Required guidance
 
 Read [execution-approval-guidance.md](execution-approval-guidance.md),
-[common task guidance](../spec-loop-plan-task/common-task-guidance.md), and
-[task-file path guidance](../spec-loop-plan-task/task-file-path-guidance.md).
-Use the [shared readiness checklist](../spec-loop-plan-task/readiness-guidance.md)
+[spec-loop-plan-task/common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md), and
+[spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md).
+Use the [spec-loop-plan-task/readiness-guidance.md](../spec-loop-plan-task/readiness-guidance.md)
 at the readiness check. Read the following only as applicable:
 
-- [Scenario and Glossary guidance](../spec-loop-plan-task/scenario-and-glossary-guidance.md)
+- [spec-loop-plan-task/scenario-and-glossary-guidance.md](../spec-loop-plan-task/scenario-and-glossary-guidance.md)
   when checking Scenario, Glossary, or new terms needed to review Design,
   diagrams, or Test specification. Use the
-  [glossary diagram rules](../spec-loop-write-glossary/glossary-format.md#diagram-rules)
+  “Diagram Rules” in [spec-loop-write-glossary/glossary-format.md](../spec-loop-write-glossary/glossary-format.md#diagram-rules)
   when checking a task visual glossary.
-- [Diagram syntax guidance](../spec-loop-plan-task/diagram-syntax-guidance.md)
+- [spec-loop-plan-task/diagram-syntax-guidance.md](../spec-loop-plan-task/diagram-syntax-guidance.md)
   when writing, revising, or checking diagram syntax or planned-change markers.
 - [spec-loop-write-readable-tests/SKILL.md](../spec-loop-write-readable-tests/SKILL.md)
-  and its [Spec Loop verification guidance](../spec-loop-write-readable-tests/spec-loop-task-verification.md)
+  and its [spec-loop-write-readable-tests/spec-loop-task-verification.md](../spec-loop-write-readable-tests/spec-loop-task-verification.md)
   when checking or revising the Test specification.
 - [spec-loop-plan-work-breakdown/SKILL.md](../spec-loop-plan-work-breakdown/SKILL.md)
   when checking a file-based work breakdown.
 
 If the work returns to planning-form selection or drafting beyond
 readiness repairs, follow [spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md).
-Use [planning-form selection guidance](../spec-loop-plan-task/planning-form-selection-guidance.md)
+Use [spec-loop-plan-task/planning-form-selection-guidance.md](../spec-loop-plan-task/planning-form-selection-guidance.md)
 if the finding reopens the planning form; do not rerun selection simply
 because the task has reached approval preparation.
 

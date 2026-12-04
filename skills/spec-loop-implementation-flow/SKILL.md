@@ -57,30 +57,34 @@ the applicable implementation route. Do not fill the gap from `Analysis`.
 Do not load the planning bundle at implementation start. Read or use these
 references only when the action applies:
 
-- On the task-file path, use the planning companion's
-  [task identification](../spec-loop-plan-task/task-file-path-guidance.md#task-file-path-readiness),
-  [administration](../spec-loop-plan-task/task-file-path-guidance.md#task-artifacts-and-administration),
-  and [lifecycle](../spec-loop-plan-task/task-file-path-guidance.md#task-states)
-  rules for the applicable task-file actions. For an authorized diagram
-  edit, follow its [diagram requirements](../spec-loop-plan-task/task-file-path-guidance.md#diagrams)
-  and read [diagram syntax guidance](../spec-loop-plan-task/diagram-syntax-guidance.md)
+- On the task-file path, use the planning companion rules for the
+  applicable task-file actions: “Task-file path readiness” in
+  [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md#task-file-path-readiness),
+  “Task Artifacts and Administration” in
+  [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md#task-artifacts-and-administration),
+  and “Task States” in
+  [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md#task-states).
+  For an authorized diagram edit, follow the requirements in the
+  “Diagrams” section of
+  [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md#diagrams)
+  and read [spec-loop-plan-task/diagram-syntax-guidance.md](../spec-loop-plan-task/diagram-syntax-guidance.md)
   before revising or checking syntax or planned-change markers. Apply the
-  [glossary diagram rules](../spec-loop-write-glossary/glossary-format.md#diagram-rules)
+  “Diagram Rules” in [spec-loop-write-glossary/glossary-format.md](../spec-loop-write-glossary/glossary-format.md#diagram-rules)
   if the authorized edit affects a task visual glossary.
 - On the chat-only path, use
-  [Chat-only task revisions](../spec-loop-plan-task/chat-only-path-guidance.md#chat-only-task-revisions)
+  “Chat-only task revisions” in [spec-loop-plan-task/chat-only-path-guidance.md](../spec-loop-plan-task/chat-only-path-guidance.md#chat-only-task-revisions)
   when recording authorized changes to the task.
 - Use [spec-loop-write-readable-tests/SKILL.md](../spec-loop-write-readable-tests/SKILL.md)
   before writing or changing automated tests. Apply the
-  [Spec Loop verification guidance](../spec-loop-write-readable-tests/spec-loop-task-verification.md)
+  [spec-loop-write-readable-tests/spec-loop-task-verification.md](../spec-loop-write-readable-tests/spec-loop-task-verification.md)
   when checking verification or aligning Test specification anchors.
 - For approved document actions, use the
-  [living document rules](../spec-loop-plan-task/common-task-guidance.md#living-documents),
+  “Living documents” in [spec-loop-plan-task/common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md#living-documents),
   [spec-loop-write-adr/SKILL.md](../spec-loop-write-adr/SKILL.md) for ADRs,
   and [spec-loop-write-glossary/SKILL.md](../spec-loop-write-glossary/SKILL.md)
   for an AsciiDoc project glossary.
 - At the completion checkpoint, apply
-  [Keep each explanation in one place](../spec-loop-plan-task/common-task-guidance.md#keep-each-explanation-in-one-place).
+  “Keep each explanation in one place” in [spec-loop-plan-task/common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md#keep-each-explanation-in-one-place).
 
 If a route returns to PLAN, read
 [spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md) and the

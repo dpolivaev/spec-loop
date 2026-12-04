@@ -10,7 +10,7 @@ description: >-
 Use this skill for file-based Spec Loop work breakdown on the
 task-file path. It is a planning companion to `spec-loop-plan-task`;
 it does not replace
-[planning-form selection](../spec-loop-plan-task/planning-form-selection-guidance.md),
+[spec-loop-plan-task/planning-form-selection-guidance.md](../spec-loop-plan-task/planning-form-selection-guidance.md),
 clarification, task-file rules, or approval gates.
 
 Use it after planning-form selection chooses `task file with subtasks`
@@ -22,9 +22,9 @@ subtask should be split.
 If this skill is loaded before planning-form selection is complete, do
 not draft breakdown artifacts. If first classification is incomplete,
 or if later planning or design may change the viable forms, return to
-[spec-loop-plan-task](../spec-loop-plan-task/SKILL.md). Otherwise
+[spec-loop-plan-task/SKILL.md](../spec-loop-plan-task/SKILL.md). Otherwise
 follow
-[guidance](../spec-loop-plan-task/planning-form-selection-guidance.md)
+[spec-loop-plan-task/planning-form-selection-guidance.md](../spec-loop-plan-task/planning-form-selection-guidance.md)
 first.
 
 If this need appears during chat-only/fileless planning, switch or

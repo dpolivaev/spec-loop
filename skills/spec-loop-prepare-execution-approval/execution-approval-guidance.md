@@ -67,7 +67,7 @@ PLAN. They do not freeze the active task.
 ## 3. Readiness loop
 
 Before seeking execution approval, follow the
-[Planning completion process](../spec-loop-plan-task/common-task-guidance.md#planning-completion-process)
+“Planning completion process” in [spec-loop-plan-task/common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md#planning-completion-process)
 and repair the active task in place for the current work item.
 Recheck affected content and dependencies after each correction;
 repeat broader checks when affected or required by governing instructions.
@@ -117,13 +117,15 @@ structure.
 
 Check that the task records the User's decisions correctly and agrees with
 relevant project documents. Apply
-[Keep each explanation in one place](../spec-loop-plan-task/common-task-guidance.md#keep-each-explanation-in-one-place).
+“Keep each explanation in one place” in [spec-loop-plan-task/common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md#keep-each-explanation-in-one-place).
 
 ## 4. Research and Design review preparation
 
 Check the current increment and its required task-level diagrams against
-both the [diagram requirements](../spec-loop-plan-task/task-file-path-guidance.md#diagrams)
-and the [syntax guidance](../spec-loop-plan-task/diagram-syntax-guidance.md).
+both the requirements in the “Diagrams” section of
+[spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md#diagrams)
+and the syntax guidance in
+[spec-loop-plan-task/diagram-syntax-guidance.md](../spec-loop-plan-task/diagram-syntax-guidance.md).
 Check required diagram content, planned-change markers, packages,
 displayed-text escaping, and the ordering of related prose. Any
 applicable violation blocks approval; fix it through the readiness loop.
@@ -132,7 +134,7 @@ Keep every diagram and its detail when removing duplicated prose.
 ## 5. Readiness checks
 
 Before showing task-file work for evaluation or requesting approval,
-read and apply the [shared readiness checklist](../spec-loop-plan-task/readiness-guidance.md)
+read and apply the [spec-loop-plan-task/readiness-guidance.md](../spec-loop-plan-task/readiness-guidance.md)
 and the diagram checks above. An unresolved material decision blocks
 approval; use the readiness loop to resolve it or report the blocker.
 For task decomposition, apply the ask-first rule in the readiness loop:

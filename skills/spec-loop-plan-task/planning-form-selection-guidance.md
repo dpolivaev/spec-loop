@@ -84,7 +84,7 @@ planning and approval requirements.
 
 After selecting `task file with subtasks` or `multiple task files /
 backlog items`, hand off to
-[spec-loop-plan-work-breakdown](../spec-loop-plan-work-breakdown/SKILL.md)
+[spec-loop-plan-work-breakdown/SKILL.md](../spec-loop-plan-work-breakdown/SKILL.md)
 before detailed clarification or planning beyond the minimum needed for
 selection and a sound rough breakdown.
 

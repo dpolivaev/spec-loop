@@ -29,7 +29,7 @@ EXECUTION, check the current increment and its required shared context:
   even if neither Scenario nor Glossary is present. Check whether those
   sections are required and that any required visual glossary matches
   its text.
-- Follow the [verification requirements](../spec-loop-write-readable-tests/spec-loop-task-verification.md)
+- Follow the [spec-loop-write-readable-tests/spec-loop-task-verification.md](../spec-loop-write-readable-tests/spec-loop-task-verification.md)
   and the applicable [formatting rules](common-task-guidance.md#formatting), including fenced
   blocks nested under task sections. On the task-file path also check the
   applicable [Research and Design diagram requirements](task-file-path-guidance.md#diagrams).

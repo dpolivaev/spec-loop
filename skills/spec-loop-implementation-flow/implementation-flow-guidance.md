@@ -51,7 +51,7 @@ Use this route when implementation stays inside the approved design
 boundary and no blocking ambiguity remains.
 
 Before writing or changing automated tests, read and follow
-[spec-loop-write-readable-tests](../spec-loop-write-readable-tests/SKILL.md).
+[spec-loop-write-readable-tests/SKILL.md](../spec-loop-write-readable-tests/SKILL.md).
 
 Adding automated tests or automated checks beyond `Test specification`
 is allowed as long as those tests or checks stay within the approved
@@ -184,7 +184,7 @@ treat it as a Test specification or Design change and use the
 applicable implementation-time route.
 
 Complete each `Living documents` action in Design, following
-[common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md#living-documents) and the project's document choices. For ADRs, use
+“Living documents” in [spec-loop-plan-task/common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md#living-documents) and the project's document choices. For ADRs, use
 [spec-loop-write-adr/SKILL.md](../spec-loop-write-adr/SKILL.md). For project glossary
 actions, preserve existing shared meaning and apply only approved task
 `Glossary` changes.
@@ -196,8 +196,8 @@ approved task meaning, use route C before continuing.
 
 Record the authorized change as the path companion requires. When it
 affects task-file diagrams, apply the
-[diagram requirements](../spec-loop-plan-task/task-file-path-guidance.md#diagrams)
-and read [diagram syntax guidance](../spec-loop-plan-task/diagram-syntax-guidance.md)
+“Diagrams” in [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md#diagrams)
+and read [spec-loop-plan-task/diagram-syntax-guidance.md](../spec-loop-plan-task/diagram-syntax-guidance.md)
 before revising or checking diagram syntax or planned-change markers.
 Reading approved diagrams to implement them does not trigger that read.
 
@@ -316,7 +316,7 @@ Before reaching `review`, ensure that:
 - planned document actions and preservation/link checks are complete and
   follow the approved task and project requirements;
 - task sections follow
-  [Keep each explanation in one place](../spec-loop-plan-task/common-task-guidance.md#keep-each-explanation-in-one-place);
+  “Keep each explanation in one place” in [spec-loop-plan-task/common-task-guidance.md](../spec-loop-plan-task/common-task-guidance.md#keep-each-explanation-in-one-place);
 - if task `Glossary` is present, `Design`, `Test specification`, and
   any project glossary file changes still match its approved terms;
 - when presenting work for User review, list each completed

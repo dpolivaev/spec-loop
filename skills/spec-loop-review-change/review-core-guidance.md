@@ -207,7 +207,7 @@ Do not force every section to use all four when one adds no value.
 Do not invent offsetting pros and cons the evidence does not support.
 
 When reviewing added or changed automated tests, read and follow
-[spec-loop-write-readable-tests](../spec-loop-write-readable-tests/SKILL.md).
+[spec-loop-write-readable-tests/SKILL.md](../spec-loop-write-readable-tests/SKILL.md).
 
 Inspect changed tests as code: fixtures, mock outcomes, assertions,
 and the behavior they actually prove. Compare coverage with relevant

@@ -166,7 +166,7 @@ readiness, not when starting to draft.
 
 For Test specification work, follow
 [spec-loop-write-readable-tests/SKILL.md](../spec-loop-write-readable-tests/SKILL.md)
-and its [Spec Loop verification guidance](../spec-loop-write-readable-tests/spec-loop-task-verification.md).
+and its [spec-loop-write-readable-tests/spec-loop-task-verification.md](../spec-loop-write-readable-tests/spec-loop-task-verification.md).
 
 ## Planning-form-specific handling
 
@@ -186,7 +186,7 @@ When this planning form is in use:
   with [common-task-guidance.md](common-task-guidance.md);
 - read [diagram-syntax-guidance.md](diagram-syntax-guidance.md) before
   writing, revising, or checking diagram syntax or planned-change markers;
-- apply the [glossary diagram rules](../spec-loop-write-glossary/glossary-format.md#diagram-rules)
+- apply the “Diagram Rules” in [spec-loop-write-glossary/glossary-format.md](../spec-loop-write-glossary/glossary-format.md#diagram-rules)
   when working on a task visual glossary;
 - use [spec-loop-compact-task-file/SKILL.md](../spec-loop-compact-task-file/SKILL.md)
   under the [Task Compaction conditions](task-file-path-guidance.md#task-compaction);
@@ -232,7 +232,7 @@ Update affected documents during implementation in the same increment. Keep
 required status updates brief.
 
 Avoid redundant documents and explanations unless explicitly required by the
-project. Use the [clarification skill](../spec-loop-clarify-task/SKILL.md) when a
+project. Use the [spec-loop-clarify-task/SKILL.md](../spec-loop-clarify-task/SKILL.md) when a
 document's purpose, audience, or needed content is unclear, or to agree how
 existing redundancy will be removed.
 
