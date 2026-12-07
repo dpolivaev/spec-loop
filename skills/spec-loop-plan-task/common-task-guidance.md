@@ -14,6 +14,33 @@ Task-file-only lifecycle, folders, tracked moves, subtasks, diagrams,
 and other task-file administration stay in
 [task-file-path-guidance.md](task-file-path-guidance.md).
 
+## Task and subtask snapshots
+
+A task without subtasks is checked as one unit. In a task with subtasks,
+`backlog` and `in-progress` subtasks form one plan with the applicable
+task-level sections. Use each subtask's status, not the task's folder or
+its position in the file. A subtask may make an exception to a task-level
+rule only if that rule permits it.
+
+When a decision changes, check the task-level sections and every open
+(`backlog` or `in-progress`) subtask it affects. Update conflicting
+requirements, diagrams and test expectations together. Do not repeat the
+decision in sections it does not affect or fully design a backlog subtask
+just to check consistency. If either implementation order is allowed, both
+must lead to the same specified behavior. If one subtask requires another
+to be implemented first, state the dependency and why it is necessary.
+File order alone is not a dependency.
+
+Implemented subtasks in `review` or `done` are snapshots. Check a snapshot
+against the rules that applied when it was implemented. Do not rewrite it
+when an open subtask changes the target behavior or a task-level rule
+changes later. A subtask explicitly reopened for further work belongs to
+the open plan again. Consistency checks alone do not reopen subtasks.
+
+A contradiction exists when two requirements governing the same case
+prescribe incompatible behavior or permissions. Research describing the
+starting state and Design changing it are not a contradiction.
+
 ## Readiness for the current task
 
 The active task artifact is the source of truth for the current task.
@@ -161,10 +188,11 @@ confirmation before creating it. If the work is a distinct work item,
 recommend a new task and wait for explicit User confirmation before
 creating it.
 
-If the same task or subtask is kept, update the governing artifact in
-PLAN, discard any implementation-created intermediate state from
-canonical planning sections, and seek renewed execution approval
-before more implementation work.
+If the same implemented subtask is to govern the change, reopen it with
+the User's approval before editing its requirements. Reopening a subtask
+does not move its parent task. Update the governing artifact in PLAN,
+discard implementation-created intermediate states from canonical planning
+sections, and seek renewed execution approval before more implementation.
 
 ## Task artifact structure and sections
 
@@ -642,9 +670,8 @@ draft and is not ready for approval.
   the subtask repeats all required context.
 - Active task artifact = working source of truth for the current
   item.
-- Older task files or superseded chat-only task states = historical
-  records; they need not stay consistent with the active artifact when
-  superseded.
+- Treat superseded chat-only task states as historical records. For earlier
+  task files and subtasks, follow [Task and subtask snapshots](#task-and-subtask-snapshots).
 - Keep only relevant task content in active context.
 
 ## Formatting

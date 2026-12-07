@@ -14,12 +14,7 @@ EXECUTION, check the current increment and its required shared context:
   User's decisions, and satisfy `AGENTS.md` and the selected path.
   Implementation additions have a researched need. Design has exact
   names and boundaries, not placeholders or unresolved material decisions.
-- For implementation work, compare `Analysis`, when present, with `Design`
-  and `Test specification`. Check that `Design` states what to implement
-  for each final decision that affects implementation, and that `Test
-  specification` states what to check where verification is needed. Check
-  for omissions as well as contradictions. If a decision changes, recheck
-  the affected sections.
+- Apply the [snapshot consistency check](#snapshot-consistency-check) below.
 - Apply the rules for [living documents](common-task-guidance.md#living-documents),
   including Research and Design requirements. Any `Implementation notes`
   describe the current implementation, not the target state.
@@ -34,6 +29,39 @@ EXECUTION, check the current increment and its required shared context:
   blocks nested under task sections. On the task-file path also check the
   applicable [Research and Design diagram requirements](task-file-path-guidance.md#diagrams).
 
-These checks apply to the current subtask plus its needed task-level
-context if the task uses subtasks. Approval preparation on the task-file
-path governs how to handle a failed check and how to ask for approval.
+Approval preparation on the task-file path governs how to handle a failed
+check and how to ask for approval.
+
+## Snapshot consistency check
+
+Use the boundary in [Task and subtask snapshots](common-task-guidance.md#task-and-subtask-snapshots).
+For each material rule, look for a concrete case in which following one
+statement would violate another:
+
+1. Identify the actor, starting state and trigger. Start from any section,
+   not just Analysis. Compare every statement governing that case, including
+   applicable task-level rules, diagrams, and test expectations across
+   the affected `backlog` and `in-progress` subtasks.
+2. Compare what is required, permitted or forbidden, in what order, and
+   what must change or remain unchanged. For a contradiction, cite both
+   statements and the case that gives incompatible outcomes. If swapping
+   implementation order would change the specified result, resolve the
+   conflict or identify the required dependency and its reason.
+3. Check that each final decision affecting implementation is reflected in
+   Design and each outcome requiring verification in Test specification. A
+   missing required outcome is an omission, not a contradictory statement.
+   Sections need not repeat rules they do not govern.
+
+Do not seek approval with an unresolved contradiction or required omission.
+Use a confirmed decision to align the affected sections; if the intended
+rule is unclear, clarify it. Neither section order nor the deployed behavior
+decides which rule is intended.
+
+- **Pass:** An implemented `review` subtask discarded edits on reload.
+  An open subtask will restore them. Leave the snapshot unchanged.
+- **Block:** An `in-progress` subtask requires restoring edits on reload,
+  but a `backlog` subtask requires discarding the same edits on the same
+  reload. Update both to agree with the confirmed rule; which is
+  implemented last must not decide the result.
+- **Block:** Scope forbids deployment; Design in the same subtask requires
+  replacing the serving app. Following Design would violate Scope.

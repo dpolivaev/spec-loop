@@ -47,8 +47,9 @@ Motivation, and already known relevant Constraints until they become
 current. Subtasks keep the normal status line.
 
 In tasks with subtasks, the shared readiness rules apply to the active
-subtask and any task-level context it depends on, not to future
-subtasks that are not yet current.
+subtask and any task-level context it depends on. Check affected open
+subtasks for consistency, not for full readiness; see
+[Task and subtask snapshots](common-task-guidance.md#task-and-subtask-snapshots).
 
 During clarification on the task-file path, the active task file is
 the governing artifact. Follow
@@ -112,13 +113,12 @@ Later implementation follow-up from a task or subtask already in
 rule in [common-task-guidance.md](common-task-guidance.md) before
 more implementation work.
 
-If that shared rule keeps the same task or subtask from `review`, it
-stays in place by default during that planning and renewed-approval
-work and keeps its `review` prefix. Do not require a move back to
-`in-progress` or separate tracking solely because the earlier
-implementation created an intermediate state. Briefly mention that the
-User may instead request a new task or subtask, a task move, or a
-subtask status change.
+If that shared rule keeps the same task from `review`, the task file
+stays in place and keeps its `review` prefix by default. For a subtask
+whose implemented requirements must change, obtain explicit approval
+to reopen it before revising those requirements, unless the User already
+requested reopening. Another open subtask changing the target does not
+by itself require reopening an implemented subtask.
 
 Tasks in `done` stay in place. If the User has not already specified
 whether to reuse the same task or subtask or use separate tracking,
@@ -190,11 +190,9 @@ Lifecycle definitions:
 - **backlog** — planned or deferred. New tasks default here.
 - **in-progress** — active research, design, implementation, or
   verification.
-- **review** — in the User review cycle. By default, a task or
-  subtask stays in `review` once that cycle is reached, including
-  same-task implementation follow-up that planning keeps on that task
-  or subtask, unless the User explicitly asks for more formal
-  tracking.
+- **review** — in the User review cycle. The task file may remain in
+  `review` during follow-up. Implemented subtasks remain snapshots unless
+  explicitly reopened.
 - **done** — User-verified completion.
 
 Lifecycle and transition rules:

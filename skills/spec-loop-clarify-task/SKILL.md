@@ -377,6 +377,19 @@ Store only final resolved content in the governing artifact when one
 exists. Do not store open questions, confidence values, or transient
 notes.
 
+Before recording a task decision, identify which increment it governs. If
+that is unclear, ask before editing. Route a decision for a later increment
+to the invoking planning workflow rather than recording it in the current
+increment's Analysis or Scope. For follow-up from review or done, use the
+[existing follow-up rules](../spec-loop-plan-task/common-task-guidance.md#later-implementation-follow-up-from-review-or-done).
+
+When recording a confirmed decision, in the same turn update the affected
+task-level sections and every `backlog` or `in-progress` subtask it governs,
+including affected diagrams and test expectations. Leave implemented
+`review` and `done` snapshots unchanged unless explicitly reopened. Apply the
+[snapshot consistency check](../spec-loop-plan-task/readiness-guidance.md#snapshot-consistency-check)
+to the changed decision, not a full readiness check to every open subtask.
+
 In task artifacts:
 - put final decisions in `Analysis` for task files or `Scope` for
   chat-only tasks;

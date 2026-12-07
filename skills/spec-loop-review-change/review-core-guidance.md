@@ -107,6 +107,14 @@ Use them to understand context and intent, not as authority over the
 final design.
 Verify every material claim against the changed files.
 
+When checking task statements for consistency, use the
+[snapshot consistency check](../spec-loop-plan-task/readiness-guidance.md#snapshot-consistency-check).
+Compare affected `backlog` and `in-progress` subtasks together with the
+applicable task-level rules. Check an implemented `review` or `done`
+snapshot against its own requirements, not a later decision. Distinguish
+incompatible requirements from an omitted requirement or an implementation
+that does not meet the agreed requirement.
+
 ## File naming
 
 Write review files under `reviews/` unless the user explicitly asks for

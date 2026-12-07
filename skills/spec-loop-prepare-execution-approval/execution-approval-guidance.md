@@ -14,8 +14,9 @@ Use the examples as pattern collections, not as required task size.
 
 Use the active task or active subtask and its required shared context.
 Update the same task file; do not create another task artifact or a
-pre-execution status. Check later subtasks only for the work breakdown;
-do not expand them or require them to be ready.
+pre-execution status. Check other open subtasks for the work breakdown
+and for consistency on decisions that affect them. Do not fully design
+them or require them to be ready.
 
 Use the required guidance listed in [SKILL.md](SKILL.md). Record new
 readiness-check decisions in the active task so it stays consistent.
