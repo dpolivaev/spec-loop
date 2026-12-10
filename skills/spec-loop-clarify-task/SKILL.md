@@ -295,8 +295,13 @@ or after one or more steps. These are all valid:
 - 1, 2, clarification effort question, 3, 4, 5.
 
 The clarification effort question is a special case of the required
-alternatives format. Use this fixed template; vary only the recommended
-option, confidence value, and reason:
+alternatives format. Ask it in the language currently used in the chat.
+Translate the entire template, including the field labels, option
+summaries, reason, and follow-up sentence. Preserve the format, including
+the option letters, confidence notation, and blank line before the reason.
+Apply the alternatives-format checks using the translated labels. Apart
+from translation, vary only the recommended option, confidence value,
+and reason:
 
 Question: How involved do you want to be in this clarification session?
 Recommended option: <A/B/C/D> (<N>%)
