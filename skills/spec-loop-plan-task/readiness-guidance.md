@@ -14,6 +14,12 @@ EXECUTION, check the current increment and its required shared context:
   User's decisions, and satisfy `AGENTS.md` and the selected path.
   Implementation additions have a researched need. Design has exact
   names and boundaries, not placeholders or unresolved material decisions.
+- For non-trivial implementation work, the
+  [Code and test structure check](common-task-guidance.md#code-and-test-structure-check)
+  was performed on the touched production code and tests, and any
+  material structural finding has either been planned as a standalone
+  preparatory refactoring or explicitly declined by the User for this
+  increment.
 - Apply the [snapshot consistency check](#snapshot-consistency-check) below.
 - Apply the rules for [living documents](common-task-guidance.md#living-documents),
   including Research and Design requirements. Any `Implementation notes`

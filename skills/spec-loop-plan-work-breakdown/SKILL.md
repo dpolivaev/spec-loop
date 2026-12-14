@@ -127,6 +127,15 @@ visible executable behavior or another immediately demonstrable
 coherent capability. For feature work, that usually means the first
 releasable vertical slice.
 
+Exception for preparatory refactoring: when the
+[Code and test structure check](../spec-loop-plan-task/common-task-guidance.md#code-and-test-structure-check)
+identifies structural or test-design problems in the touched area that
+materially increase change cost, edit spread, or test fragility,
+prefer placing a standalone preparatory refactoring (sub)task before
+the first feature slice. That refactoring (sub)task must still make no
+intended externally observable behavior change and remain
+independently acceptable if no later slice is implemented.
+
 Defer setup, generation, storage, orchestration, and generalization
 until they affect the accepted result of that (sub)task, unless
 they are required for coherence or independent acceptability.

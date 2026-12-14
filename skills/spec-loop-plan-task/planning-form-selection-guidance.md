@@ -38,8 +38,10 @@ For non-trivial implementation, name any split points that would
 produce separately reviewable tasks or subtasks as part of filtering.
 For feature work, those tasks or subtasks should usually each be one
 releasable vertical slice. If the same overall change contains
-standalone refactoring plus later behavior change, treat that as a
-candidate split:
+standalone refactoring plus later behavior change — including a
+standalone preparatory refactoring proposed after the
+[Code and test structure check](common-task-guidance.md#code-and-test-structure-check)
+in `Research` — treat that as a candidate split:
 - Keep `multiple task files / backlog items` when separate releases are
   advisable, including standalone refactoring only when that split also
   needs separate release decisions.

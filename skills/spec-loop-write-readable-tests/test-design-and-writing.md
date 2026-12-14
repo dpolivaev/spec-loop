@@ -27,13 +27,18 @@ Automated tests must verify each acceptance behavior at the closest
 supported relevant boundary practical for the work. Direct service,
 application, handler, or helper tests may supplement coverage, but they
 do not satisfy an acceptance case whose behavior is defined at a
-broader boundary. For rendered UI behavior, the acceptance case is not
-satisfied unless a test, at any test level, exercises the rendered
-control or event path, such as submit, click, change, navigation, or
-keyboard input, unless the work states why that boundary is
-impractical. Do not require a broader end-to-end boundary when the
-approved behavior is internal and no externally observable or
-supported-contract behavior changes.
+broader boundary. Maintain a balanced test pyramid and avoid an
+inverted test pyramid: keep boundary and integration tests focused on
+real wiring, persistence, transaction, and external contract checks,
+and verify pure logic permutations, validation matrices, and formatting
+edge cases with fast direct unit or component tests instead of
+repeating them through slow integration stacks. For rendered UI
+behavior, the acceptance case is not satisfied unless a test, at any
+test level, exercises the rendered control or event path, such as
+submit, click, change, navigation, or keyboard input, unless the work
+states why that boundary is impractical. Do not require a broader
+end-to-end boundary when the approved behavior is internal and no
+externally observable or supported-contract behavior changes.
 
 When behavior crosses UI, representation, rendering, persistence,
 messaging, routing, process, or side-effect boundaries, automated tests
@@ -121,6 +126,11 @@ anchor.
   outcomes. Booleans as ordinary input data are not the problem.
 - Share fixture noise and substantial reusable assertions only when
   the test's purpose and expected result remain visible.
+- Assert at the domain or contract abstraction level rather than
+  repeating raw wire-format positions, internal table layouts, or
+  duplicated setup SQL across many tests. Extract shared domain-level
+  fixture or assertion helpers when one internal format or schema
+  change would otherwise break unrelated tests.
 - Preserve meaningful assertions when simplifying, including ordering
   and absence of side effects when those are required behavior.
 

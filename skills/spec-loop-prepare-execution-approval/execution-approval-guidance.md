@@ -88,7 +88,10 @@ If readiness checks fail, use this branch order:
 
 Do not silently restructure task files. For a no-subtask
 implementation task, check this before approval: is it clearly safe to
-review, implement, test, and accept this as one piece?
+review, implement, test, and accept this as one piece — including
+whether any structural finding from the
+[Code and test structure check](../spec-loop-plan-task/common-task-guidance.md#code-and-test-structure-check)
+should become a standalone preparatory refactoring subtask first?
 
 If not, the task is not approval-ready. Do not seek execution
 approval. List the visible slices or the uncertainty. If one rewrite is

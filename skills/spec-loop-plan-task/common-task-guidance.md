@@ -396,6 +396,41 @@ those facts only.
 
 Do not repeat `Analysis` points here in decision-and-rationale form.
 
+#### Code and test structure check
+
+For non-trivial implementation work, before drafting feature `Design`
+or `Test specification`, inspect the production code and tests the task
+will touch for concrete structural or test-design problems:
+
+- production code mixing unrelated responsibilities or layers in one
+  class or method that this task would widen further;
+- missing seams or boundaries forcing one conceptual change to edit
+  many callers;
+- duplicated logic across sibling flows that is already diverging; or
+- test-design problems defined in
+  [spec-loop-write-readable-tests/test-design-and-writing.md](../spec-loop-write-readable-tests/test-design-and-writing.md):
+  an inverted test pyramid (slow integration tests carrying pure logic
+  or validation matrices), low-level wire-format or raw-SQL assertions
+  repeated across many tests, or repetitive test boilerplate that this
+  task would duplicate.
+
+Record structural findings in `Research` only when concrete problems
+exist, naming the affected types or test containers and the specific
+friction they create. If no structural or test-design problem
+materially affects the task, record nothing extra.
+
+When a structural finding materially increases change cost, edit
+spread, review risk, or test fragility for the current task, propose a
+standalone preparatory refactoring subtask (or separate refactoring
+task when separate release decisions are advisable) before drafting
+feature `Design` and `Test specification`. If a real structural or
+test-design problem sits outside the current task's blast radius,
+propose a separate backlog item instead of blocking the current task.
+Wait for explicit User agreement before restructuring the task or
+adding refactoring scope. Once the User declines a proposed preparatory
+refactoring for the current increment, do not re-propose it at
+approval preparation unless new evidence appears.
+
 ### Analysis
 
 Authoritative ledger of final clarification decisions and succinct

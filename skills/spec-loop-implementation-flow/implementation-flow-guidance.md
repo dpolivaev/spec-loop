@@ -98,6 +98,35 @@ Return to PLAN when the change affects any of the following:
 - serialized, persisted, or configuration contracts; or
 - dependency decisions not already approved.
 
+Also use Route C immediately when **non-converging implementation
+failures** indicate an underlying structural or test-design blocker:
+- two or more fix attempts on the same failing boundary keep exposing
+  new failures across unrelated callers or tests;
+- getting tests green requires mechanically patching low-level
+  wire-format assertions or raw setup/query SQL across many test files
+  because of missing seams or test abstractions; or
+- progress requires workarounds or edits outside the approved `Design`.
+
+Ordinary local errors (for example a typo, an incorrect query predicate,
+or a single missing fixture field) are fixed in place under Route A.
+When non-converging failures occur instead:
+1. Stop editing immediately; do not keep iterating on patches.
+2. Report the repeating failure pattern, the specific structural or
+   test-design root cause, and the proposed standalone preparatory
+   refactoring.
+3. Ask for explicit User approval before changing repository or VCS
+   state or restructuring the plan:
+   - park the in-progress changes in a temporary branch (or, if
+     mid-merge with unresolved conflicts, confirm whether to commit the
+     current state on a temporary branch, save a patch, or abort the
+     merge cleanly) so the refactoring starts from a clean base;
+   - return to PLAN to add and execute the standalone refactoring
+     subtask or task; and
+   - after that refactoring is accepted, ask the User explicitly
+     whether to continue by merging or rebasing the parked branch, or
+     to re-implement on the refactored base using the parked branch as
+     reference and drop the parked branch.
+
 When this route applies, return to `spec-loop-plan-task`. Use the path
 companion for the next path-specific steps before more implementation work
 continues.
