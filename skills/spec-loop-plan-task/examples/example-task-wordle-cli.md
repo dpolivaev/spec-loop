@@ -64,18 +64,11 @@ PlantUML writing hints:
 
   ```mermaid
   flowchart LR
-      subgraph actor[Actor]
-          P[Player]
-      end
+      CM[CLI mode]
+      FT[CLI feedback]
+      WLP[Word list path]
+      AC[Attempt count]
 
-      subgraph cli[CLI concepts]
-          CM[CLI mode]
-          FT[CLI feedback]
-          WLP[Word list path]
-          AC[Attempt count]
-      end
-
-      P -->|uses| CM
       CM -->|shows| FT
       CM -->|selects| WLP
       CM -->|selects| AC

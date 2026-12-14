@@ -17,19 +17,19 @@ a|
   <<subsystem-other,Other Area>> through
   <<term-example,linked terms>>.
 
+| <<subsystem-other,Other Area>>: A subsystem that uses
+<<term-other,Other Term>>.
+a|
+* <<subsystem-other,Other Area>> relates to
+  <<subsystem-example,Example Area>> through <<term-other,Other Term>>.
+
 |===
 
 [mermaid]
 ----
 graph LR
-  user["User"]
-
-  subgraph subsystems["Domain"]
-    example["Example Area"]
-    other["Other Area"]
-  end
-
-  user -->|uses| example
+  example["Example Area"]
+  other["Other Area"]
   example -->|relates to| other
 ----
 
@@ -48,3 +48,37 @@ a|
 * The <<term-example,Example Term>> can appear in a boundary case.
 
 |===
+
+[mermaid]
+----
+graph LR
+  example["Example Term"]
+  subgraph otherArea["Other Area"]
+    other["Other Term"]
+  end
+  example -->|relates to| other
+----
+
+[#subsystem-other]
+== <<overview-table,Other Area>>
+
+[cols="6,10",options="header"]
+|===
+| Term | Usage
+
+| [[term-other]]Other Term: A term used in <<subsystem-other,Other Area>>.
+a|
+* An <<term-other,Other Term>> is referenced by an
+  <<term-example,Example Term>>.
+
+|===
+
+[mermaid]
+----
+graph LR
+  other["Other Term"]
+  subgraph exampleArea["Example Area"]
+    example["Example Term"]
+  end
+  other -->|is referenced by| example
+----

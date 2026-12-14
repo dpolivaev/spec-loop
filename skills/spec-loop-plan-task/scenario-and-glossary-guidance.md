@@ -110,6 +110,8 @@ This file covers the term check and extra drafting guidance. It does not repeat:
   [spec-loop-write-glossary/glossary-format.md](../spec-loop-write-glossary/glossary-format.md) to task visual
   glossaries too.
 - In particular:
+  - use only glossary terms as nodes. Each node label must match a
+    term defined in the applicable task or project glossary exactly;
   - keep the diagram consistent with the glossary text;
   - update the diagram in the same change when glossary
     relationships, boundaries, actors, or flows change;

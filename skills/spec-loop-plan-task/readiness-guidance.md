@@ -29,7 +29,8 @@ EXECUTION, check the current increment and its required shared context:
   [Scenario and Glossary guidance](scenario-and-glossary-guidance.md),
   even if neither Scenario nor Glossary is present. Check whether those
   sections are required and that any required visual glossary matches
-  its text.
+  its text. Check that every visual glossary node label exactly matches
+  a term defined in the applicable task or project glossary.
 - Follow the [spec-loop-write-readable-tests/spec-loop-task-verification.md](../spec-loop-write-readable-tests/spec-loop-task-verification.md)
   and the applicable [formatting rules](common-task-guidance.md#formatting), including fenced
   blocks nested under task sections. On the task-file path also check the

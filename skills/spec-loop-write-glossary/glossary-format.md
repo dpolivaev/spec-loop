@@ -204,6 +204,14 @@ Exclude by default:
   boundaries, actors, or flows shown in diagrams, update the diagrams
   in the same change.
 - Use diagrams as focused visual context, not as the source of truth.
+- Every node must represent a glossary term and display that term
+  exactly as defined. This includes nodes in external subgraphs.
+  In an overview, subsystem names defined in the overview table are
+  glossary terms.
+- To show a relationship between instances of the same glossary term,
+  you can use a self-reference on that term's node. To show how the
+  instances interact over time, you can use a sequence diagram in
+  Research or Design, not in the Glossary.
 - Prefer one small overview Mermaid diagram and one focused Mermaid
   diagram after each area table.
 - Prefer several small diagrams over one crowded graph.
@@ -217,9 +225,9 @@ Exclude by default:
   relationships explicit.
 - If a diagram is still too crowded after that restructuring, split
   the content into smaller diagrams.
-- In glossary diagrams, keep Mermaid node labels as ordinary plain
-  words. Put exact code, API, method, field, or serialized names in the
-  glossary text instead of diagram labels.
+- Use plain language in diagrams. If a term requires exact code, API,
+  method, field, or serialized syntax, keep it in the glossary text
+  rather than inventing a different label for the diagram.
 - Label every Mermaid connection.
 - Do not rely on Mermaid click or href links for document navigation;
   use AsciiDoc anchors and cross-references instead.

@@ -33,3 +33,11 @@ a|
   <<term-purchase-request,Purchase Requests>>.
 
 |===
+
+[mermaid]
+----
+graph LR
+  rule["Approval Rule"] -->|evaluates| request["Purchase Request"]
+  rule -->|can require| group["Reviewer Group"]
+  group -->|reviews| request
+----
