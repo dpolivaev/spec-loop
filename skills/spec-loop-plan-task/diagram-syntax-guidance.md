@@ -37,6 +37,10 @@ only the task's lifecycle does not require this reference.
     do not shorten signatures or shrink text to fit.
 - Before writing or revising any PlantUML class diagram:
   - add `set separator none`;
+  - keep PlantUML's default visibility icons in both Research and
+    Design. Keep visibility modifiers (`+`, `-`, `#`, `~`) in the source.
+    Do not use `skinparam classAttributeIconSize 0` or otherwise render
+    visibility as literal symbols. Keep planned-change markers separate;
   - use exactly one top-level `package` block;
   - put every other `package` block inside that outer package;
   - for package blocks that represent hierarchical identifiers, such as
