@@ -394,7 +394,9 @@ increment's Analysis or Scope. For follow-up from review or done, use the
 When recording a confirmed decision, in the same turn update the affected
 task-level sections and every `backlog` or `in-progress` subtask it governs,
 including affected diagrams and test expectations. Leave implemented
-`review` and `done` snapshots unchanged unless explicitly reopened. Apply the
+`review` and `done` snapshots unchanged unless reopened under
+[Task States](../spec-loop-plan-task/task-file-path-guidance.md#task-states).
+Apply the
 [snapshot consistency check](../spec-loop-plan-task/readiness-guidance.md#snapshot-consistency-check)
 to the changed decision, not a full readiness check to every open subtask.
 

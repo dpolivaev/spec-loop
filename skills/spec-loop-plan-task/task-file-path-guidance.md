@@ -26,19 +26,19 @@ current task. If the task uses subtasks, it is also the source of
 truth for the current subtask plus the task-level context it depends
 on.
 
-When a task file has or may have subtasks, do not infer the active
-subtask from the folder path. Before identifying the current subtask,
-claiming lifecycle status, moving a task or subtask status, seeking
-execution approval, or presenting completion, search the file for
-subtask heading and status lines:
+For every task file, including one without subtasks, search for status
+lines and subtask headings before identifying the current subtask,
+claiming or changing lifecycle status, seeking execution approval, or
+presenting completion:
 
 `rg -n '^## Subtask:|^- \*\*Status:\*\*' <task-file>`
 
-Use the folder path as task-level status only. Use subtask
-`- **Status:**` lines as subtask-level status. If a task in `review`
-has an `in-progress` subtask, state both statuses explicitly and base
-readiness, approval, and completion claims on the active subtask plus
-needed task-level context.
+Read task and subtask statuses separately under [Task States](#task-states).
+No matches means the task uses the folder status and has no subtasks.
+Do not infer the active subtask from the folder or task status. If a
+task in `review` or `done` has an `in-progress` subtask, state both
+statuses explicitly and base readiness, approval, and completion claims
+on the active subtask plus needed task-level context.
 
 Initial backlog tasks and subtasks created by
 [spec-loop-plan-work-breakdown/SKILL.md](../spec-loop-plan-work-breakdown/SKILL.md)
@@ -101,7 +101,9 @@ appear in multiple backlog folders, once in `review`, and once in
 
 #### Status moves
 
-Move task files between folders to reflect lifecycle state.
+Apply [Task States](#task-states) to determine whether a task status
+change requires a folder move or an edit in place. Apply the naming
+and tracked move rules only when the file actually changes folders.
 
 Backlog subfolder moves: organizational only. Adjust backlog prefixes
 to fit target. For lifecycle-folder moves, remove any existing
@@ -113,17 +115,14 @@ Later implementation follow-up from a task or subtask already in
 rule in [common-task-guidance.md](common-task-guidance.md) before
 more implementation work.
 
-If that shared rule keeps the same task from `review`, the task file
-stays in place and keeps its `review` prefix by default. For a subtask
-whose implemented requirements must change, obtain explicit approval
-to reopen it before revising those requirements, unless the User already
-requested reopening. Another open subtask changing the target does not
-by itself require reopening an implemented subtask.
+Reopen the affected `review` item before revising its implemented
+requirements. A change to another open subtask does not by itself
+reopen an implemented subtask.
 
-Tasks in `done` stay in place. If the User has not already specified
-whether to reuse the same task or subtask or use separate tracking,
-ask. Do not substantially rework `done` sections or subtasks unless
-the User asks.
+For `done`, ask whether to reuse the same task or subtask or use
+separate tracking unless the User has already specified that choice.
+Do not substantially rework `done` sections or subtasks unless the
+User asks.
 
 #### Tracked moves
 
@@ -134,14 +133,11 @@ review and commit. For new untracked files: move in filesystem, then
 
 #### Commit checks
 
-Update subtask status on lifecycle state change. Before each
-task-scoped commit: check relevant task files. If relevant task files
-are modified, those modifications must be staged and included in the
-same commit. Do not invent synthetic task-file edits solely to satisfy
-this coupling. Propose needed status or folder changes. Apply only
-after explicit User confirmation, except LLM applies `in-progress` ->
-`review` directly when implementation and required automated
-verification are complete under `spec-loop-implementation-flow`.
+Before each task-scoped commit, check relevant task files against
+[Task States](#task-states). Include modified task files in the same
+commit and stage their changes. Do not invent synthetic task-file edits
+solely to satisfy this coupling. A commit request does not authorize
+a move to `done`.
 
 No generated or local-only artifacts in commits. If accidentally
 tracked: untrack, add or update ignore rule before continuing, unless
@@ -159,7 +155,7 @@ reporting.
 
 #### Done cleanup
 
-Keep done tasks under `done` with global three-digit prefix
+Keep tasks with status `done` under `done` with global three-digit prefix
 (independent of backlog and review prefixes). When moving a task file
 into `done`, rename it to the next `done` prefix. Never keep the old
 backlog, `in-progress`, or `review` prefix. Delete from working tree
@@ -176,62 +172,75 @@ Phases = what work may happen now. Lifecycle states = where tracked
 work sits.
 
 Representation:
-- Task state = top-level folder.
-- Tasks in `review` or `done` stay there by default.
-- Later implementation follow-up from `review` or `done` returns to PLAN.
-  During that planning and renewed-approval work, a `review` item may
-  stay in place without a new subtask. A `done` item is reused only
-  when the User chooses that.
-- Only subtasks have status fields. The task status itself is
-  indicated only by its folder.
-- Subtask lifecycle: `- **Status:** <status>`.
+- The task-level `- **Status:** <status>` immediately after the
+  identifier takes precedence over the top-level lifecycle folder.
+  If absent, the folder determines task status. Include the field
+  only while task status differs from the folder.
+- Each `## Subtask:` heading has its own required `- **Status:** <status>`
+  line. It never sets the task status.
 
 Lifecycle definitions:
 - **backlog** — planned or deferred. New tasks default here.
 - **in-progress** — active research, design, implementation, or
   verification.
-- **review** — in the User review cycle. The task file may remain in
-  `review` during follow-up. Implemented subtasks remain snapshots unless
-  explicitly reopened.
+- **review** — in the User review cycle. Implemented subtasks remain
+  snapshots until reopened.
 - **done** — User-verified completion.
 
-Lifecycle and transition rules:
-- Same transition guards as [SKILL.md](SKILL.md) and the shared readiness rules.
-- Allowed task-file moves: `backlog` <-> `in-progress` -> `review` ->
-  `done`, plus explicit User-requested `review` -> `in-progress`.
-- If `in-progress` is empty and only one new task is being created,
-  place it in `in-progress`, otherwise in `backlog`.
-- LLM moves `in-progress` -> `review` when implementation and
-  required automated verification are complete under
-  `spec-loop-implementation-flow`.
-- LLM moves `in-progress` -> `review` for investigation-only work when
-  approved investigation work is complete, `Findings` records the
-  final output, and any `Test specification` checks are satisfied.
-- For investigation-only subtasks, the LLM changes the current subtask
-  `Status` from `in-progress` to `review` under the same guard.
-- Later implementation follow-up from `review` or `done` returns to
-  PLAN before more implementation work.
-- During that planning and renewed-approval work, a `review` item
-  stays in `review` by default. The LLM must not move a task back to
-  `in-progress` or change a subtask from `review` to `in-progress`
-  unless the User explicitly asks.
-- For follow-up from `done`, if the User has not already chosen
-  whether to reuse the same task or subtask or use separate tracking,
-  ask before revising the artifact.
-- When the User explicitly changes a subtask from `review` to
-  `in-progress` during that follow-up, the overall task may stay in
-  `review` unless the User also requests a task-level move.
-- Subtask status changes apply only to that subtask unless the User
-  explicitly says otherwise.
-- Task with subtasks: move task to `review` when no unfinished
-  task-level or subtask-level work remains and at least one subtask is
-  in `review`.
-- Task with subtasks: move task to `done` only when every subtask is
-  `done` and the User explicitly requests moving the task to `done`.
-- The LLM may propose a task-level move when its guard becomes true,
-  but must not assume an unrequested task-level `done` move.
-- Moving into `done` is user-only, always. The LLM must never move a
-  task or subtask to `done` without explicit User request.
+Task files in `review` or `done` stay there by default. Reopening a task
+or subtask does not move or rename the file. Preserve its numeric
+prefix to avoid renumbering and unnecessary moves in version control.
+
+- For a reopened task, set the task-level `Status` to `in-progress`.
+  Record subsequent status changes in place until the status matches
+  the folder again, then remove the field.
+- On return to `review`, remove the field in the `review` folder or
+  set it to `review` in the `done` folder. On an explicitly requested
+  return to `done` in the `done` folder, remove the field.
+- For other task transitions, move the file to the target folder.
+  In particular, completing a task in the `review` folder still
+  requires the normal move to `done` on explicit User request.
+- For a subtask transition, update its own status line. Reopening
+  only a subtask leaves the task status and other subtasks unchanged.
+
+Only the transitions below are allowed for tasks and subtasks.
+A transition does not authorize EXECUTION. The readiness and explicit
+execution approval requirements in [SKILL.md](SKILL.md) still apply.
+
+- **Initial placement:** If `in-progress` is empty and only one new task
+  is being created, place it in `in-progress`, otherwise in `backlog`.
+- **`backlog` → `in-progress`:** Change status automatically when active
+  work starts. When starting a subtask, also set its parent task to
+  `in-progress` if its status is `backlog`. Leave other subtasks unchanged.
+- **`in-progress` → `review`:** Change status automatically when the
+  applicable completion conditions are met:
+  - Implementation: the completion checkpoint in
+    [spec-loop-implementation-flow](../spec-loop-implementation-flow/SKILL.md)
+    passes, including required automated verification.
+  - Investigation: the approved investigation is complete, `Findings`
+    records the final output and any `Test specification` checks are
+    satisfied.
+  - For a task with subtasks, change task status only when no unfinished
+    task-level work remains and every subtask is in `review` or `done`.
+    For the first move into the `review` folder, at least one subtask
+    must be in `review`.
+- **`in-progress` → `backlog`:** Change status on an explicit or implicit
+  User request to defer the work.
+- **`review` or `done` → `in-progress`:** Reopen the affected task or
+  subtask under the follow-up rules below.
+- **`review` → `done`:** Change status only on an explicit User request
+  to mark that task or subtask `done`. A task with subtasks requires every
+  subtask to be `done`.
+
+An explicit or implicit User request can reopen a task or subtask.
+For example, asking for a correction to the same task reopens it;
+asking a question about it does not. Return to PLAN and follow
+[Status moves](#status-moves), including the reuse decision for `done`.
+
+For deferral or reopening, the User need not name the status. Act
+without separate confirmation when the requested work and affected
+item are clear. Otherwise ask before acting. Deferring a subtask does
+not by itself move its parent or siblings.
 
 ## Task Structure on the task-file path
 

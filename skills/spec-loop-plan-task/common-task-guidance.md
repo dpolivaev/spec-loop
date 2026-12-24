@@ -34,8 +34,8 @@ File order alone is not a dependency.
 Implemented subtasks in `review` or `done` are snapshots. Check a snapshot
 against the rules that applied when it was implemented. Do not rewrite it
 when an open subtask changes the target behavior or a task-level rule
-changes later. A subtask explicitly reopened for further work belongs to
-the open plan again. Consistency checks alone do not reopen subtasks.
+changes later. A reopened subtask belongs to the open plan again.
+Consistency checks alone do not reopen subtasks.
 
 A contradiction exists when two requirements governing the same case
 prescribe incompatible behavior or permissions. Research describing the
@@ -188,9 +188,10 @@ confirmation before creating it. If the work is a distinct work item,
 recommend a new task and wait for explicit User confirmation before
 creating it.
 
-If the same implemented subtask is to govern the change, reopen it with
-the User's approval before editing its requirements. Reopening a subtask
-does not move its parent task. Update the governing artifact in PLAN,
+For task-file work, follow [Task States](task-file-path-guidance.md#task-states)
+to reopen the affected task or subtask before editing its requirements
+when the same item is reused.
+Update the governing artifact in PLAN,
 discard implementation-created intermediate states from canonical planning
 sections, and seek renewed execution approval before more implementation.
 
@@ -219,6 +220,9 @@ labels below.
     `YYYY-MM-DD-<slug>` where `<slug>` is 1-2 keywords from the
     task title or intended filename.
   - Value present = **Primary Identifier** for commit messages.
+- Task files only: `- **Status:** <status>` immediately after the
+  identifier only when task status differs from the folder; see
+  [Task States](task-file-path-guidance.md#task-states).
 - Full-form main task sections as bold-label list items in this order:
   - `- **Scope:**`
   - `- **Motivation:**`

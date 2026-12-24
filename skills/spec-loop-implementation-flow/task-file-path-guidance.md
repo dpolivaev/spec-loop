@@ -10,9 +10,12 @@ commits, read the applicable sections of the planning companion:
 “Task-file path readiness” in [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md#task-file-path-readiness),
 “Task Artifacts and Administration” in [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md#task-artifacts-and-administration),
 and “Task States” in [spec-loop-plan-task/task-file-path-guidance.md](../spec-loop-plan-task/task-file-path-guidance.md#task-states).
-When the task file has or may have subtasks, apply the heading/status
-search rule before selecting the active subtask, claiming lifecycle
-status, or making lifecycle changes.
+Apply the heading/status search rule even without subtasks. Read the
+task-level status before relying on the folder for lifecycle changes.
+
+Apply [Task States](../spec-loop-plan-task/task-file-path-guidance.md#task-states)
+at implementation start if the approved task or current subtask is
+still in `backlog`. Do not ask for separate permission to change status.
 
 Do not treat the active subtask as self-sufficient. Before
 implementation or implementation-time clarification from a subtask,
@@ -31,9 +34,8 @@ Only these task-file edits are allowed:
 - add or update `Implementation notes` at the mandatory checkpoint;
 - update canonical task sections only when the shared core gives
   explicit authority for that change;
-- perform the explicitly allowed lifecycle transition, including the
-  minimal status or folder edits required by the Task-file
-  Path Guidance; and
+- apply the lifecycle rules above, making only the required status
+  or folder changes; and
 - perform minimal mechanical cleanup strictly incidental to one of the
   allowed edits above, such as wrapping, indentation, spacing, or
   nearby list-formatting cleanup required to keep the file readable
@@ -107,15 +109,15 @@ Example task-file content when notes are relevant:
 
 ## 3. Task-file expression of `review`
 
-When the shared completion checklist passes, express `review` on the
-Task-file path using the Task-file Path Guidance lifecycle rules.
+When the shared completion checklist passes, apply the following
+status changes automatically, without asking for confirmation.
+Follow [Task States](../spec-loop-plan-task/task-file-path-guidance.md#task-states)
+to update or remove the task-level field in place for reopened tasks.
+Move the file to `review` only from the `in-progress` folder:
 
 - Without subtasks: move the task from `in-progress` to `review`.
 - With subtasks: move the current subtask from `in-progress` to
   `review`.
-- When that subtask move leaves no more task-level or subtask-level
-  work expected and every subtask is either `review` or `done`, move
-  the overall task to `review` too.
-- Do not move the overall task to `review` yet if more task-level work
-  is still expected or another subtask is still `backlog` or
-  `in-progress`.
+- If the parent task's status is `in-progress`, set it to `review`
+  only when the task-level completion conditions in Task States are
+  met. Do not infer the parent task's status from a subtask change.
