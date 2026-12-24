@@ -23,6 +23,9 @@ This repository currently ships these skills:
      default; a lighter form needs to meet the rules and have the user's
      permission. Chat-only tasks have exactly Scope, Design, and Test
      specification;
+   - [taskless technical experiments](../skills/spec-loop-plan-task/SKILL.md#taskless-technical-experiments)
+     run on request without loading the planning skill or asking for
+     separate approval;
    - marks planned additions, unchanged reuse, modifications, and removals
      in task-file Design class diagrams; see the
      [diagram policy](diagram-and-rendering-policy.md) for notation and rendering;
@@ -145,6 +148,7 @@ This repository currently ships these skills:
      uses a task file by default and asks permission before using a
      lighter form. When the form no longer fits, change it and apply the
      new form's rules. Permission to use a form does not approve execution.
+     Taskless technical experiments do not require this selection step.
    * **[skills/spec-loop-plan-work-breakdown/SKILL.md](../skills/spec-loop-plan-work-breakdown/SKILL.md)**
      defines file-based work breakdown after subtask or multi-task
      planning forms are selected, including the default rule that

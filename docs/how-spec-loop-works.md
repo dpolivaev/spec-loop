@@ -1,6 +1,8 @@
 # How Spec Loop Works
 
-Spec Loop follows this workflow:
+Spec Loop describes a workflow for non-trivial implementation changes
+and for investigations that need explicit planning, separate tracking,
+or a reviewable output:
 - **clarify** - [spec-loop-clarify-task](../skills/spec-loop-clarify-task/) resolves material unresolved
   questions before or during planning.
 - **plan** - the [spec-loop-plan-task](../skills/spec-loop-plan-task/) bundle governs plan-first

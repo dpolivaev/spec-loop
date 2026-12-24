@@ -1,5 +1,9 @@
 # Planning-form selection guidance
 
+[Taskless technical experiments](SKILL.md#taskless-technical-experiments)
+are decided before this step. Do not filter forms or ask for permission
+again for those experiments.
+
 Choose from:
 - `taskless`;
 - `chat-only task`;

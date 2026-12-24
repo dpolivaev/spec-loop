@@ -59,6 +59,9 @@ If no invoking workflow exists, stop with the blocker and ask the User
 which workflow or artifact should own it. Do not continue a workflow
 step that depends on the unresolved result.
 
+This stop condition does not apply to user-requested taskless technical
+experiments.
+
 ## Phase and handoff
 
 Clarification stays in the invoking workflow phase when one exists:

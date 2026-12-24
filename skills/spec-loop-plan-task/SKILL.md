@@ -1,11 +1,11 @@
 ---
 name: spec-loop-plan-task
 description: >-
-  Choose the planning form for new work and plan it before execution.
-  Use this skill to decide whether the work is taskless, chat-only, a
-  task file, a task file with subtasks, or multiple task files /
-  backlog items, and to create the needed plan for non-trivial implementation
-  work or investigation work that needs its own task.
+  Read this skill to choose a planning form for new work or to plan
+  non-trivial implementation work or an investigation that needs a task.
+  A user-requested, non-persistent technical experiment is taskless if
+  it changes no project files and needs only a chat answer, with no
+  separate planning or tracking. Skip this skill for such experiments.
 ---
 
 Use this skill for planning-form selection and task planning before
@@ -43,7 +43,7 @@ explicitly agrees.
 
 After execution approval for implementation work, follow
 [spec-loop-implementation-flow/SKILL.md](../spec-loop-implementation-flow/SKILL.md).
-After execution approval for investigation work, do only the approved
+After execution approval for an investigation task, do only the approved
 investigation. Record the final output in `Findings` for task files or
 `Scope` for chat-only tasks. Complete any required `Test specification`
 checks, then present or move the task/subtask to `review` under the
@@ -85,7 +85,8 @@ A task file is the default. A lighter form must meet the rules and
 have the User's permission.
 
 After first classification, read and follow
-[planning-form-selection-guidance.md](planning-form-selection-guidance.md).
+[planning-form-selection-guidance.md](planning-form-selection-guidance.md)
+unless the work is a [taskless technical experiment](#taskless-technical-experiments).
 
 ## Current-first detailed planning for file-based multi-item work
 
@@ -284,3 +285,16 @@ a planning artifact; project glossary actions happen only during EXECUTION.
 ## Related skills
 
 Use [spec-loop-setup-doc-rendering/SKILL.md](../spec-loop-setup-doc-rendering/SKILL.md) for rendering setup.
+
+## Taskless technical experiments
+
+If the User asks for a non-persistent technical experiment that changes
+no project files and needs only a chat answer, without separate planning
+or tracking, run it and report the result in chat. Do not load additional
+planning guidance, ask for a planning form, or request separate execution
+approval.
+
+The request covers only the experiment. Keep all safety and project
+rules in force. If the work needs a reviewable artifact, persistent
+changes, or implementation, apply normal planning and approval rules
+before doing that work.
